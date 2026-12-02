@@ -1,0 +1,1201 @@
+id,command_line,process_name,port,ip,tags,severity,category,source
+ALT-0001,powershell.exe -enc ...,powershell.exe,443,10.7.58.36,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0002,rundll32.exe ...,sc.exe,445,10.0.24.56,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0003,psexec.exe ...,wmic.exe,3389,10.7.115.151,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0004,tar.exe -czf ...,rclone.exe,21,10.10.72.40,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0005,svchost.exe -k ...,powershell.exe,4443,10.12.25.92,c2|beacon,critical,C2,synthetic-week2
+ALT-0006,robocopy.exe ...,MpCmdRun.exe,9418,10.17.32.250,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0007,powershell.exe -enc ...,mshta.exe,443,10.18.50.181,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0008,rundll32.exe ...,reg.exe,389,10.2.219.60,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0009,mstsc.exe ...,ssh.exe,3389,10.20.214.94,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0010,curl.exe -X POST ...,curl.exe,8443,10.21.69.180,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0011,python3.exe -c ...,python3.exe,9001,10.14.98.70,c2|beacon,high,C2,synthetic-week2
+ALT-0012,robocopy.exe ...,MpCmdRun.exe,80,10.1.207.81,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0013,mshta.exe ...,powershell.exe,8080,10.18.225.184,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0014,reg.exe add ...,sc.exe,0,10.20.118.37,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0015,wmic.exe ...,wmic.exe,22,10.23.150.110,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0016,scp.exe -P 2222 ...,curl.exe,8443,10.4.131.127,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0017,powershell.exe -c ...,powershell.exe,9001,10.20.41.203,c2|beacon,critical,C2,synthetic-week2
+ALT-0018,MpCmdRun.exe -SignatureUpdate,git.exe,9418,10.19.120.136,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0019,powershell.exe -enc ...,powershell.exe,443,10.24.165.88,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0020,schtasks.exe /create ...,sc.exe,135,10.14.1.245,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0021,wmic.exe ...,psexec.exe,22,10.20.130.156,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0022,rclone.exe copy ...,curl.exe,8443,10.17.245.200,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0023,svchost.exe -k ...,curl.exe,4443,10.3.238.93,c2|beacon,critical,C2,synthetic-week2
+ALT-0024,wuauclt.exe /DetectNow,MpCmdRun.exe,80,10.18.243.21,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0025,wscript.exe ...,powershell.exe,8080,10.4.169.122,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0026,schtasks.exe /create ...,sc.exe,135,10.17.194.187,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0027,ssh.exe ...,mstsc.exe,22,10.14.231.133,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0028,tar.exe -czf ...,rclone.exe,8443,10.2.87.6,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0029,python3.exe -c ...,powershell.exe,4443,10.22.162.16,c2|beacon,high,C2,synthetic-week2
+ALT-0030,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,0,10.2.132.61,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0031,wscript.exe ...,cmd.exe,8080,10.23.240.226,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0032,reg.exe add ...,sc.exe,0,10.6.25.25,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0033,ssh.exe ...,mstsc.exe,3389,10.14.222.187,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0034,tar.exe -czf ...,tar.exe,21,10.23.87.205,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0035,python3.exe -c ...,python3.exe,9001,10.17.115.36,c2|beacon,critical,C2,synthetic-week2
+ALT-0036,wuauclt.exe /DetectNow,robocopy.exe,9418,10.7.224.237,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0037,wscript.exe ...,powershell.exe,4444,10.20.139.215,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0038,rundll32.exe ...,reg.exe,135,10.13.125.124,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0039,mstsc.exe ...,psexec.exe,135,10.12.1.253,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0040,curl.exe -X POST ...,scp.exe,2222,10.13.179.246,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0041,python3.exe -c ...,python3.exe,443,10.6.248.15,c2|beacon,high,C2,synthetic-week2
+ALT-0042,robocopy.exe ...,MpCmdRun.exe,443,10.18.123.129,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0043,cmd.exe /c ...,powershell.exe,4444,10.5.18.153,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0044,reg.exe add ...,sc.exe,445,10.18.64.149,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0045,psexec.exe ...,mstsc.exe,22,10.8.53.172,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0046,curl.exe -X POST ...,rclone.exe,2222,10.12.34.172,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0047,curl.exe -s ...,svchost.exe,4443,10.0.118.160,c2|beacon,high,C2,synthetic-week2
+ALT-0048,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,0,10.4.239.90,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0049,cmd.exe /c ...,mshta.exe,443,10.5.113.214,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0050,rundll32.exe ...,schtasks.exe,445,10.4.68.30,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0051,wmic.exe ...,ssh.exe,22,10.19.54.184,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0052,rclone.exe copy ...,curl.exe,21,10.8.232.233,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0053,powershell.exe -c ...,curl.exe,443,10.1.1.86,c2|beacon,high,C2,synthetic-week2
+ALT-0054,robocopy.exe ...,wuauclt.exe,9418,10.17.181.110,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0055,powershell.exe -enc ...,powershell.exe,4444,10.22.232.39,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0056,schtasks.exe /create ...,reg.exe,0,10.4.11.79,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0057,psexec.exe ...,ssh.exe,135,10.21.64.171,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0058,curl.exe -X POST ...,scp.exe,8443,10.7.222.42,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0059,curl.exe -s ...,powershell.exe,9001,10.23.237.86,c2|beacon,critical,C2,synthetic-week2
+ALT-0060,wuauclt.exe /DetectNow,robocopy.exe,80,10.25.180.28,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0061,powershell.exe -enc ...,wscript.exe,8080,10.6.210.236,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0062,schtasks.exe /create ...,schtasks.exe,135,10.7.7.169,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0063,mstsc.exe ...,ssh.exe,22,10.2.248.198,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0064,curl.exe -X POST ...,scp.exe,2222,10.0.30.225,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0065,python3.exe -c ...,svchost.exe,4443,10.3.153.112,c2|beacon,critical,C2,synthetic-week2
+ALT-0066,robocopy.exe ...,git.exe,443,10.12.231.148,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0067,mshta.exe ...,powershell.exe,80,10.0.134.237,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0068,schtasks.exe /create ...,sc.exe,445,10.21.236.85,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0069,psexec.exe ...,ssh.exe,22,10.21.105.84,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0070,curl.exe -X POST ...,rclone.exe,8443,10.13.171.241,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0071,python3.exe -c ...,svchost.exe,8081,10.17.214.1,c2|beacon,critical,C2,synthetic-week2
+ALT-0072,robocopy.exe ...,wuauclt.exe,9418,10.25.149.156,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0073,mshta.exe ...,wscript.exe,80,10.14.173.55,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0074,reg.exe add ...,rundll32.exe,389,10.16.170.163,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0075,psexec.exe ...,wmic.exe,22,10.7.207.51,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0076,tar.exe -czf ...,tar.exe,8443,10.15.157.218,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0077,curl.exe -s ...,curl.exe,9001,10.22.179.99,c2|beacon,critical,C2,synthetic-week2
+ALT-0078,git.exe pull ...,wuauclt.exe,80,10.20.177.2,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0079,wscript.exe ...,cmd.exe,8080,10.25.246.179,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0080,rundll32.exe ...,reg.exe,445,10.14.35.206,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0081,ssh.exe ...,mstsc.exe,3389,10.17.115.230,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0082,scp.exe -P 2222 ...,scp.exe,2222,10.24.64.216,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0083,curl.exe -s ...,python3.exe,443,10.14.20.183,c2|beacon,critical,C2,synthetic-week2
+ALT-0084,wuauclt.exe /DetectNow,robocopy.exe,0,10.10.229.139,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0085,cmd.exe /c ...,cmd.exe,8080,10.12.178.40,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0086,rundll32.exe ...,sc.exe,0,10.10.139.120,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0087,psexec.exe ...,wmic.exe,3389,10.12.232.198,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0088,tar.exe -czf ...,scp.exe,21,10.0.242.91,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0089,curl.exe -s ...,curl.exe,9001,10.15.57.70,c2|beacon,critical,C2,synthetic-week2
+ALT-0090,git.exe pull ...,MpCmdRun.exe,9418,10.10.172.174,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0091,cmd.exe /c ...,wscript.exe,8080,10.19.137.7,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0092,rundll32.exe ...,rundll32.exe,0,10.4.222.119,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0093,psexec.exe ...,ssh.exe,3389,10.10.55.117,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0094,curl.exe -X POST ...,scp.exe,2222,10.24.244.213,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0095,svchost.exe -k ...,powershell.exe,8081,10.0.192.139,c2|beacon,high,C2,synthetic-week2
+ALT-0096,robocopy.exe ...,wuauclt.exe,443,10.24.246.167,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0097,powershell.exe -enc ...,cmd.exe,8080,10.0.160.40,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0098,reg.exe add ...,sc.exe,445,10.18.243.56,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0099,ssh.exe ...,ssh.exe,135,10.19.156.247,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0100,tar.exe -czf ...,rclone.exe,2222,10.3.149.7,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0101,curl.exe -s ...,curl.exe,9001,10.2.152.177,c2|beacon,high,C2,synthetic-week2
+ALT-0102,MpCmdRun.exe -SignatureUpdate,robocopy.exe,443,10.25.252.145,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0103,mshta.exe ...,wscript.exe,443,10.2.130.166,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0104,rundll32.exe ...,sc.exe,0,10.3.111.246,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0105,mstsc.exe ...,wmic.exe,3389,10.5.188.134,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0106,curl.exe -X POST ...,scp.exe,21,10.13.212.188,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0107,svchost.exe -k ...,python3.exe,4443,10.8.226.116,c2|beacon,high,C2,synthetic-week2
+ALT-0108,git.exe pull ...,git.exe,0,10.0.127.218,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0109,cmd.exe /c ...,wscript.exe,8080,10.11.205.67,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0110,schtasks.exe /create ...,schtasks.exe,445,10.16.243.49,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0111,wmic.exe ...,mstsc.exe,3389,10.17.195.62,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0112,scp.exe -P 2222 ...,scp.exe,21,10.25.5.24,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0113,python3.exe -c ...,curl.exe,9001,10.9.170.149,c2|beacon,critical,C2,synthetic-week2
+ALT-0114,git.exe pull ...,robocopy.exe,9418,10.23.141.85,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0115,wscript.exe ...,mshta.exe,443,10.8.60.31,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0116,schtasks.exe /create ...,rundll32.exe,135,10.6.56.190,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0117,ssh.exe ...,ssh.exe,445,10.6.76.59,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0118,rclone.exe copy ...,curl.exe,443,10.22.137.33,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0119,powershell.exe -c ...,powershell.exe,443,10.22.242.33,c2|beacon,critical,C2,synthetic-week2
+ALT-0120,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,0,10.15.123.113,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0121,cmd.exe /c ...,powershell.exe,443,10.15.30.211,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0122,sc.exe config ...,sc.exe,445,10.18.162.176,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0123,wmic.exe ...,wmic.exe,22,10.2.64.31,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0124,scp.exe -P 2222 ...,rclone.exe,21,10.14.233.114,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0125,curl.exe -s ...,svchost.exe,4443,10.19.246.190,c2|beacon,high,C2,synthetic-week2
+ALT-0126,wuauclt.exe /DetectNow,wuauclt.exe,0,10.21.21.41,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0127,cmd.exe /c ...,powershell.exe,8080,10.0.105.116,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0128,schtasks.exe /create ...,rundll32.exe,135,10.9.181.73,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0129,psexec.exe ...,wmic.exe,22,10.25.203.161,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0130,rclone.exe copy ...,scp.exe,443,10.17.58.166,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0131,svchost.exe -k ...,python3.exe,4443,10.1.43.203,c2|beacon,critical,C2,synthetic-week2
+ALT-0132,robocopy.exe ...,git.exe,443,10.14.177.78,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0133,wscript.exe ...,mshta.exe,80,10.14.21.154,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0134,sc.exe config ...,schtasks.exe,389,10.0.24.59,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0135,ssh.exe ...,psexec.exe,135,10.15.133.167,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0136,curl.exe -X POST ...,rclone.exe,21,10.20.209.126,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0137,curl.exe -s ...,svchost.exe,8081,10.10.83.172,c2|beacon,high,C2,synthetic-week2
+ALT-0138,wuauclt.exe /DetectNow,robocopy.exe,9418,10.22.127.74,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0139,wscript.exe ...,powershell.exe,80,10.2.81.65,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0140,rundll32.exe ...,sc.exe,445,10.21.223.139,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0141,mstsc.exe ...,psexec.exe,135,10.16.93.160,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0142,scp.exe -P 2222 ...,tar.exe,8443,10.8.141.34,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0143,curl.exe -s ...,curl.exe,4443,10.0.250.162,c2|beacon,high,C2,synthetic-week2
+ALT-0144,wuauclt.exe /DetectNow,robocopy.exe,443,10.17.105.24,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0145,powershell.exe -enc ...,wscript.exe,4444,10.20.214.40,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0146,schtasks.exe /create ...,schtasks.exe,0,10.15.251.121,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0147,mstsc.exe ...,wmic.exe,3389,10.6.236.154,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0148,rclone.exe copy ...,tar.exe,2222,10.24.203.219,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0149,svchost.exe -k ...,svchost.exe,4443,10.9.186.77,c2|beacon,critical,C2,synthetic-week2
+ALT-0150,wuauclt.exe /DetectNow,git.exe,9418,10.11.86.142,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0151,wscript.exe ...,wscript.exe,443,10.6.252.179,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0152,sc.exe config ...,reg.exe,0,10.1.82.191,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0153,mstsc.exe ...,mstsc.exe,135,10.15.247.10,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0154,curl.exe -X POST ...,tar.exe,21,10.3.135.234,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0155,powershell.exe -c ...,python3.exe,8081,10.20.249.40,c2|beacon,high,C2,synthetic-week2
+ALT-0156,git.exe pull ...,robocopy.exe,0,10.19.178.102,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0157,powershell.exe -enc ...,mshta.exe,80,10.10.161.184,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0158,rundll32.exe ...,rundll32.exe,135,10.20.176.236,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0159,wmic.exe ...,psexec.exe,3389,10.3.195.163,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0160,tar.exe -czf ...,scp.exe,8443,10.22.77.232,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0161,powershell.exe -c ...,svchost.exe,4443,10.9.92.96,c2|beacon,critical,C2,synthetic-week2
+ALT-0162,wuauclt.exe /DetectNow,wuauclt.exe,9418,10.18.175.203,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0163,cmd.exe /c ...,cmd.exe,4444,10.19.223.98,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0164,sc.exe config ...,reg.exe,135,10.14.164.66,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0165,ssh.exe ...,psexec.exe,3389,10.9.174.140,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0166,tar.exe -czf ...,scp.exe,2222,10.18.77.164,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0167,svchost.exe -k ...,curl.exe,443,10.6.99.219,c2|beacon,critical,C2,synthetic-week2
+ALT-0168,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,9418,10.18.92.148,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0169,mshta.exe ...,powershell.exe,80,10.8.3.145,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0170,sc.exe config ...,schtasks.exe,135,10.19.206.91,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0171,wmic.exe ...,ssh.exe,135,10.20.25.232,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0172,tar.exe -czf ...,curl.exe,21,10.1.149.94,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0173,powershell.exe -c ...,svchost.exe,443,10.23.107.45,c2|beacon,high,C2,synthetic-week2
+ALT-0174,wuauclt.exe /DetectNow,robocopy.exe,0,10.5.66.234,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0175,mshta.exe ...,mshta.exe,4444,10.14.247.20,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0176,reg.exe add ...,sc.exe,389,10.2.203.102,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0177,ssh.exe ...,psexec.exe,3389,10.11.173.192,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0178,curl.exe -X POST ...,scp.exe,2222,10.3.173.60,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0179,powershell.exe -c ...,svchost.exe,9001,10.20.17.163,c2|beacon,critical,C2,synthetic-week2
+ALT-0180,robocopy.exe ...,git.exe,443,10.4.12.243,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0181,mshta.exe ...,wscript.exe,4444,10.3.61.228,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0182,sc.exe config ...,sc.exe,389,10.21.244.191,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0183,wmic.exe ...,mstsc.exe,445,10.15.158.105,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0184,tar.exe -czf ...,curl.exe,8443,10.14.114.244,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0185,svchost.exe -k ...,powershell.exe,443,10.17.231.251,c2|beacon,critical,C2,synthetic-week2
+ALT-0186,MpCmdRun.exe -SignatureUpdate,git.exe,0,10.6.248.32,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0187,powershell.exe -enc ...,cmd.exe,4444,10.1.202.86,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0188,reg.exe add ...,reg.exe,445,10.24.142.54,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0189,wmic.exe ...,ssh.exe,135,10.25.231.153,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0190,curl.exe -X POST ...,rclone.exe,8443,10.17.65.205,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0191,powershell.exe -c ...,powershell.exe,9001,10.0.92.203,c2|beacon,high,C2,synthetic-week2
+ALT-0192,robocopy.exe ...,MpCmdRun.exe,80,10.8.14.33,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0193,wscript.exe ...,powershell.exe,4444,10.15.115.200,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0194,rundll32.exe ...,sc.exe,135,10.19.12.187,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0195,mstsc.exe ...,psexec.exe,445,10.15.217.103,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0196,tar.exe -czf ...,scp.exe,21,10.2.231.21,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0197,python3.exe -c ...,powershell.exe,9001,10.8.160.163,c2|beacon,critical,C2,synthetic-week2
+ALT-0198,git.exe pull ...,robocopy.exe,9418,10.16.155.111,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0199,powershell.exe -enc ...,cmd.exe,80,10.14.228.59,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0200,schtasks.exe /create ...,sc.exe,0,10.13.187.25,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0201,mstsc.exe ...,ssh.exe,22,10.11.245.40,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0202,scp.exe -P 2222 ...,tar.exe,443,10.2.24.111,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0203,svchost.exe -k ...,python3.exe,4443,10.18.245.144,c2|beacon,critical,C2,synthetic-week2
+ALT-0204,MpCmdRun.exe -SignatureUpdate,git.exe,0,10.21.241.193,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0205,powershell.exe -enc ...,mshta.exe,443,10.11.27.148,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0206,reg.exe add ...,sc.exe,135,10.3.90.217,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0207,psexec.exe ...,ssh.exe,135,10.25.110.217,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0208,tar.exe -czf ...,curl.exe,443,10.5.70.180,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0209,svchost.exe -k ...,svchost.exe,4443,10.5.223.37,c2|beacon,critical,C2,synthetic-week2
+ALT-0210,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,443,10.2.192.136,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0211,wscript.exe ...,wscript.exe,80,10.10.41.95,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0212,schtasks.exe /create ...,rundll32.exe,445,10.4.41.194,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0213,psexec.exe ...,ssh.exe,3389,10.21.109.125,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0214,scp.exe -P 2222 ...,scp.exe,2222,10.6.194.132,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0215,svchost.exe -k ...,curl.exe,4443,10.9.174.174,c2|beacon,critical,C2,synthetic-week2
+ALT-0216,robocopy.exe ...,MpCmdRun.exe,80,10.12.253.154,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0217,powershell.exe -enc ...,cmd.exe,443,10.6.197.36,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0218,schtasks.exe /create ...,schtasks.exe,445,10.0.128.192,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0219,wmic.exe ...,wmic.exe,3389,10.17.181.59,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0220,curl.exe -X POST ...,tar.exe,21,10.23.11.112,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0221,curl.exe -s ...,powershell.exe,443,10.18.110.147,c2|beacon,critical,C2,synthetic-week2
+ALT-0222,git.exe pull ...,robocopy.exe,443,10.12.6.248,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0223,cmd.exe /c ...,wscript.exe,443,10.2.112.217,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0224,reg.exe add ...,sc.exe,0,10.16.21.102,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0225,ssh.exe ...,wmic.exe,22,10.24.44.20,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0226,tar.exe -czf ...,rclone.exe,2222,10.11.187.246,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0227,python3.exe -c ...,powershell.exe,9001,10.8.51.45,c2|beacon,high,C2,synthetic-week2
+ALT-0228,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,9418,10.14.194.145,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0229,wscript.exe ...,mshta.exe,443,10.4.113.18,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0230,sc.exe config ...,schtasks.exe,389,10.18.15.91,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0231,ssh.exe ...,mstsc.exe,3389,10.1.15.95,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0232,tar.exe -czf ...,tar.exe,21,10.14.149.142,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0233,curl.exe -s ...,python3.exe,443,10.19.122.129,c2|beacon,high,C2,synthetic-week2
+ALT-0234,MpCmdRun.exe -SignatureUpdate,git.exe,443,10.25.231.215,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0235,powershell.exe -enc ...,cmd.exe,4444,10.7.182.113,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0236,reg.exe add ...,schtasks.exe,389,10.9.100.105,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0237,psexec.exe ...,ssh.exe,445,10.10.25.143,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0238,scp.exe -P 2222 ...,curl.exe,2222,10.23.219.169,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0239,svchost.exe -k ...,powershell.exe,9001,10.11.80.248,c2|beacon,critical,C2,synthetic-week2
+ALT-0240,wuauclt.exe /DetectNow,MpCmdRun.exe,0,10.17.97.165,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0241,cmd.exe /c ...,powershell.exe,80,10.16.93.5,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0242,schtasks.exe /create ...,reg.exe,135,10.10.243.197,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0243,wmic.exe ...,wmic.exe,135,10.4.20.76,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0244,tar.exe -czf ...,curl.exe,8443,10.19.97.40,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0245,python3.exe -c ...,python3.exe,8081,10.1.106.94,c2|beacon,high,C2,synthetic-week2
+ALT-0246,git.exe pull ...,robocopy.exe,9418,10.7.137.62,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0247,wscript.exe ...,cmd.exe,443,10.21.243.147,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0248,sc.exe config ...,schtasks.exe,0,10.16.136.108,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0249,wmic.exe ...,wmic.exe,22,10.1.165.124,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0250,tar.exe -czf ...,tar.exe,2222,10.2.196.42,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0251,curl.exe -s ...,python3.exe,8081,10.2.243.234,c2|beacon,high,C2,synthetic-week2
+ALT-0252,git.exe pull ...,robocopy.exe,443,10.13.14.102,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0253,mshta.exe ...,cmd.exe,80,10.2.96.58,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0254,schtasks.exe /create ...,rundll32.exe,389,10.25.38.36,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0255,ssh.exe ...,mstsc.exe,135,10.24.181.121,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0256,tar.exe -czf ...,tar.exe,443,10.8.56.214,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0257,curl.exe -s ...,powershell.exe,443,10.7.78.32,c2|beacon,high,C2,synthetic-week2
+ALT-0258,wuauclt.exe /DetectNow,git.exe,9418,10.2.29.215,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0259,powershell.exe -enc ...,cmd.exe,8080,10.9.110.1,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0260,reg.exe add ...,sc.exe,135,10.21.172.22,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0261,psexec.exe ...,psexec.exe,3389,10.15.12.163,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0262,curl.exe -X POST ...,curl.exe,443,10.11.202.18,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0263,python3.exe -c ...,powershell.exe,443,10.4.12.91,c2|beacon,critical,C2,synthetic-week2
+ALT-0264,wuauclt.exe /DetectNow,git.exe,9418,10.20.47.208,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0265,powershell.exe -enc ...,wscript.exe,4444,10.9.52.12,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0266,rundll32.exe ...,schtasks.exe,389,10.16.102.254,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0267,ssh.exe ...,psexec.exe,135,10.9.92.221,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0268,curl.exe -X POST ...,curl.exe,443,10.25.95.112,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0269,curl.exe -s ...,curl.exe,443,10.5.128.178,c2|beacon,critical,C2,synthetic-week2
+ALT-0270,robocopy.exe ...,robocopy.exe,443,10.23.109.21,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0271,cmd.exe /c ...,mshta.exe,443,10.3.21.84,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0272,schtasks.exe /create ...,sc.exe,0,10.5.177.114,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0273,mstsc.exe ...,psexec.exe,22,10.19.112.71,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0274,tar.exe -czf ...,tar.exe,21,10.11.132.206,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0275,powershell.exe -c ...,python3.exe,8081,10.1.33.18,c2|beacon,high,C2,synthetic-week2
+ALT-0276,robocopy.exe ...,robocopy.exe,9418,10.18.9.155,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0277,wscript.exe ...,mshta.exe,443,10.14.196.20,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0278,schtasks.exe /create ...,sc.exe,389,10.20.72.64,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0279,psexec.exe ...,wmic.exe,3389,10.16.100.234,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0280,tar.exe -czf ...,curl.exe,2222,10.22.115.55,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0281,curl.exe -s ...,python3.exe,4443,10.4.219.19,c2|beacon,critical,C2,synthetic-week2
+ALT-0282,wuauclt.exe /DetectNow,git.exe,443,10.25.175.248,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0283,mshta.exe ...,powershell.exe,443,10.9.218.41,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0284,schtasks.exe /create ...,reg.exe,445,10.6.203.36,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0285,mstsc.exe ...,psexec.exe,22,10.17.147.95,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0286,rclone.exe copy ...,tar.exe,443,10.9.102.184,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0287,curl.exe -s ...,curl.exe,4443,10.4.249.82,c2|beacon,high,C2,synthetic-week2
+ALT-0288,git.exe pull ...,git.exe,0,10.4.225.213,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0289,cmd.exe /c ...,cmd.exe,80,10.16.234.223,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0290,rundll32.exe ...,reg.exe,389,10.5.42.83,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0291,ssh.exe ...,ssh.exe,445,10.8.51.163,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0292,curl.exe -X POST ...,rclone.exe,2222,10.19.137.24,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0293,python3.exe -c ...,python3.exe,443,10.18.11.212,c2|beacon,high,C2,synthetic-week2
+ALT-0294,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,0,10.20.54.197,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0295,wscript.exe ...,powershell.exe,80,10.20.140.75,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0296,sc.exe config ...,reg.exe,0,10.9.117.19,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0297,wmic.exe ...,mstsc.exe,3389,10.15.119.53,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0298,rclone.exe copy ...,curl.exe,2222,10.23.253.221,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0299,curl.exe -s ...,python3.exe,443,10.16.144.28,c2|beacon,critical,C2,synthetic-week2
+ALT-0300,wuauclt.exe /DetectNow,git.exe,443,10.8.116.64,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0301,powershell.exe -enc ...,powershell.exe,443,10.12.222.158,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0302,reg.exe add ...,reg.exe,389,10.18.185.81,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0303,wmic.exe ...,mstsc.exe,3389,10.15.226.79,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0304,tar.exe -czf ...,tar.exe,21,10.16.118.248,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0305,python3.exe -c ...,svchost.exe,4443,10.1.73.127,c2|beacon,critical,C2,synthetic-week2
+ALT-0306,robocopy.exe ...,MpCmdRun.exe,443,10.13.35.226,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0307,mshta.exe ...,wscript.exe,443,10.1.103.14,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0308,schtasks.exe /create ...,schtasks.exe,445,10.12.130.116,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0309,psexec.exe ...,wmic.exe,445,10.12.96.204,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0310,curl.exe -X POST ...,rclone.exe,8443,10.19.131.103,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0311,powershell.exe -c ...,powershell.exe,9001,10.22.86.206,c2|beacon,critical,C2,synthetic-week2
+ALT-0312,git.exe pull ...,wuauclt.exe,80,10.10.239.157,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0313,cmd.exe /c ...,wscript.exe,443,10.18.87.130,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0314,schtasks.exe /create ...,sc.exe,445,10.11.85.173,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0315,mstsc.exe ...,ssh.exe,445,10.19.122.68,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0316,rclone.exe copy ...,tar.exe,21,10.5.135.162,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0317,python3.exe -c ...,python3.exe,4443,10.18.243.180,c2|beacon,high,C2,synthetic-week2
+ALT-0318,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.10.108.39,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0319,cmd.exe /c ...,wscript.exe,80,10.23.187.16,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0320,reg.exe add ...,schtasks.exe,0,10.16.97.81,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0321,mstsc.exe ...,ssh.exe,22,10.21.198.223,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0322,curl.exe -X POST ...,scp.exe,8443,10.7.72.143,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0323,python3.exe -c ...,svchost.exe,443,10.22.54.177,c2|beacon,critical,C2,synthetic-week2
+ALT-0324,robocopy.exe ...,git.exe,0,10.17.240.240,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0325,mshta.exe ...,mshta.exe,4444,10.18.174.140,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0326,sc.exe config ...,schtasks.exe,135,10.9.11.74,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0327,ssh.exe ...,mstsc.exe,22,10.23.123.55,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0328,curl.exe -X POST ...,curl.exe,8443,10.3.158.190,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0329,python3.exe -c ...,powershell.exe,9001,10.20.60.14,c2|beacon,high,C2,synthetic-week2
+ALT-0330,git.exe pull ...,robocopy.exe,9418,10.3.175.198,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0331,powershell.exe -enc ...,cmd.exe,80,10.20.240.226,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0332,sc.exe config ...,reg.exe,389,10.10.74.166,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0333,psexec.exe ...,wmic.exe,445,10.5.107.226,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0334,tar.exe -czf ...,scp.exe,21,10.5.240.192,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0335,powershell.exe -c ...,powershell.exe,443,10.18.155.28,c2|beacon,critical,C2,synthetic-week2
+ALT-0336,robocopy.exe ...,git.exe,9418,10.4.218.130,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0337,mshta.exe ...,cmd.exe,4444,10.10.42.188,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0338,schtasks.exe /create ...,reg.exe,445,10.23.87.203,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0339,wmic.exe ...,wmic.exe,3389,10.13.132.84,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0340,scp.exe -P 2222 ...,tar.exe,8443,10.4.123.83,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0341,powershell.exe -c ...,svchost.exe,8081,10.7.115.193,c2|beacon,critical,C2,synthetic-week2
+ALT-0342,robocopy.exe ...,robocopy.exe,443,10.8.168.93,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0343,cmd.exe /c ...,powershell.exe,4444,10.14.79.41,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0344,schtasks.exe /create ...,rundll32.exe,389,10.11.158.57,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0345,wmic.exe ...,mstsc.exe,135,10.14.192.254,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0346,curl.exe -X POST ...,scp.exe,21,10.24.138.206,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0347,python3.exe -c ...,powershell.exe,8081,10.16.181.93,c2|beacon,high,C2,synthetic-week2
+ALT-0348,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,80,10.18.138.39,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0349,mshta.exe ...,wscript.exe,4444,10.21.53.184,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0350,rundll32.exe ...,sc.exe,445,10.14.34.132,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0351,mstsc.exe ...,psexec.exe,3389,10.21.207.79,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0352,tar.exe -czf ...,scp.exe,2222,10.0.191.56,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0353,powershell.exe -c ...,curl.exe,443,10.22.17.139,c2|beacon,high,C2,synthetic-week2
+ALT-0354,MpCmdRun.exe -SignatureUpdate,git.exe,443,10.9.105.47,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0355,wscript.exe ...,mshta.exe,80,10.14.223.235,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0356,sc.exe config ...,rundll32.exe,135,10.20.221.90,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0357,wmic.exe ...,mstsc.exe,135,10.23.251.58,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0358,tar.exe -czf ...,curl.exe,21,10.21.185.140,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0359,curl.exe -s ...,python3.exe,9001,10.14.89.40,c2|beacon,critical,C2,synthetic-week2
+ALT-0360,wuauclt.exe /DetectNow,MpCmdRun.exe,443,10.25.170.108,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0361,powershell.exe -enc ...,cmd.exe,8080,10.2.26.153,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0362,sc.exe config ...,rundll32.exe,135,10.23.12.103,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0363,wmic.exe ...,wmic.exe,445,10.4.129.75,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0364,curl.exe -X POST ...,curl.exe,8443,10.9.225.37,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0365,curl.exe -s ...,svchost.exe,443,10.1.143.243,c2|beacon,high,C2,synthetic-week2
+ALT-0366,git.exe pull ...,git.exe,443,10.11.242.165,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0367,wscript.exe ...,mshta.exe,80,10.13.39.77,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0368,reg.exe add ...,sc.exe,135,10.7.77.220,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0369,mstsc.exe ...,psexec.exe,3389,10.13.143.136,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0370,scp.exe -P 2222 ...,rclone.exe,2222,10.6.85.166,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0371,curl.exe -s ...,svchost.exe,4443,10.17.186.213,c2|beacon,high,C2,synthetic-week2
+ALT-0372,MpCmdRun.exe -SignatureUpdate,robocopy.exe,9418,10.21.155.155,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0373,powershell.exe -enc ...,cmd.exe,8080,10.15.54.223,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0374,schtasks.exe /create ...,rundll32.exe,135,10.6.247.190,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0375,mstsc.exe ...,wmic.exe,135,10.12.235.62,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0376,curl.exe -X POST ...,curl.exe,21,10.14.137.167,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0377,svchost.exe -k ...,svchost.exe,443,10.16.226.128,c2|beacon,critical,C2,synthetic-week2
+ALT-0378,MpCmdRun.exe -SignatureUpdate,git.exe,0,10.6.95.81,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0379,powershell.exe -enc ...,cmd.exe,8080,10.0.67.142,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0380,schtasks.exe /create ...,reg.exe,135,10.10.59.98,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0381,mstsc.exe ...,ssh.exe,22,10.24.211.126,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0382,scp.exe -P 2222 ...,scp.exe,8443,10.23.204.91,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0383,python3.exe -c ...,curl.exe,9001,10.17.254.165,c2|beacon,high,C2,synthetic-week2
+ALT-0384,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,443,10.24.2.106,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0385,cmd.exe /c ...,powershell.exe,8080,10.0.56.130,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0386,schtasks.exe /create ...,rundll32.exe,0,10.21.125.5,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0387,mstsc.exe ...,psexec.exe,445,10.16.185.71,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0388,curl.exe -X POST ...,tar.exe,21,10.25.241.233,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0389,powershell.exe -c ...,powershell.exe,9001,10.7.50.159,c2|beacon,critical,C2,synthetic-week2
+ALT-0390,robocopy.exe ...,robocopy.exe,9418,10.2.96.246,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0391,wscript.exe ...,cmd.exe,8080,10.9.176.212,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0392,rundll32.exe ...,rundll32.exe,0,10.12.97.142,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0393,psexec.exe ...,psexec.exe,135,10.2.128.217,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0394,curl.exe -X POST ...,tar.exe,443,10.7.55.231,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0395,svchost.exe -k ...,powershell.exe,4443,10.21.237.72,c2|beacon,high,C2,synthetic-week2
+ALT-0396,wuauclt.exe /DetectNow,robocopy.exe,443,10.6.151.37,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0397,wscript.exe ...,powershell.exe,443,10.5.145.62,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0398,schtasks.exe /create ...,sc.exe,135,10.25.254.177,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0399,ssh.exe ...,psexec.exe,445,10.13.60.215,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0400,curl.exe -X POST ...,scp.exe,2222,10.0.163.70,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0401,curl.exe -s ...,python3.exe,443,10.17.241.97,c2|beacon,critical,C2,synthetic-week2
+ALT-0402,wuauclt.exe /DetectNow,git.exe,443,10.24.159.76,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0403,powershell.exe -enc ...,powershell.exe,443,10.4.98.183,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0404,sc.exe config ...,schtasks.exe,389,10.3.24.2,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0405,mstsc.exe ...,ssh.exe,22,10.3.34.23,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0406,scp.exe -P 2222 ...,scp.exe,21,10.3.7.23,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0407,powershell.exe -c ...,svchost.exe,8081,10.0.75.106,c2|beacon,critical,C2,synthetic-week2
+ALT-0408,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,80,10.21.98.44,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0409,mshta.exe ...,mshta.exe,443,10.15.38.17,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0410,sc.exe config ...,schtasks.exe,0,10.9.124.201,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0411,ssh.exe ...,ssh.exe,135,10.23.161.127,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0412,rclone.exe copy ...,scp.exe,443,10.4.78.2,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0413,svchost.exe -k ...,curl.exe,443,10.14.86.111,c2|beacon,high,C2,synthetic-week2
+ALT-0414,robocopy.exe ...,robocopy.exe,80,10.15.81.46,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0415,mshta.exe ...,mshta.exe,80,10.18.201.63,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0416,sc.exe config ...,schtasks.exe,0,10.11.30.239,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0417,wmic.exe ...,psexec.exe,3389,10.22.54.113,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0418,tar.exe -czf ...,scp.exe,21,10.4.163.78,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0419,svchost.exe -k ...,python3.exe,8081,10.25.97.19,c2|beacon,critical,C2,synthetic-week2
+ALT-0420,git.exe pull ...,git.exe,9418,10.17.10.203,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0421,powershell.exe -enc ...,powershell.exe,8080,10.21.171.91,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0422,rundll32.exe ...,sc.exe,389,10.25.111.28,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0423,psexec.exe ...,ssh.exe,135,10.16.192.133,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0424,rclone.exe copy ...,scp.exe,2222,10.12.119.198,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0425,svchost.exe -k ...,powershell.exe,8081,10.3.76.107,c2|beacon,high,C2,synthetic-week2
+ALT-0426,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,0,10.9.88.117,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0427,wscript.exe ...,mshta.exe,80,10.3.113.185,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0428,schtasks.exe /create ...,rundll32.exe,389,10.1.208.182,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0429,psexec.exe ...,ssh.exe,445,10.21.205.43,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0430,rclone.exe copy ...,rclone.exe,8443,10.10.144.110,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0431,python3.exe -c ...,curl.exe,9001,10.5.164.169,c2|beacon,critical,C2,synthetic-week2
+ALT-0432,git.exe pull ...,MpCmdRun.exe,80,10.14.152.110,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0433,powershell.exe -enc ...,cmd.exe,8080,10.8.193.181,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0434,rundll32.exe ...,reg.exe,389,10.10.51.118,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0435,ssh.exe ...,mstsc.exe,22,10.19.100.157,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0436,tar.exe -czf ...,curl.exe,2222,10.14.159.45,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0437,powershell.exe -c ...,python3.exe,443,10.3.62.79,c2|beacon,high,C2,synthetic-week2
+ALT-0438,wuauclt.exe /DetectNow,robocopy.exe,80,10.16.100.108,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0439,cmd.exe /c ...,wscript.exe,80,10.5.125.163,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0440,reg.exe add ...,sc.exe,389,10.4.48.81,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0441,psexec.exe ...,ssh.exe,445,10.15.35.50,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0442,scp.exe -P 2222 ...,scp.exe,21,10.13.182.216,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0443,curl.exe -s ...,python3.exe,4443,10.18.8.204,c2|beacon,high,C2,synthetic-week2
+ALT-0444,robocopy.exe ...,MpCmdRun.exe,0,10.7.138.74,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0445,wscript.exe ...,wscript.exe,4444,10.18.30.69,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0446,rundll32.exe ...,sc.exe,135,10.13.27.189,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0447,ssh.exe ...,psexec.exe,3389,10.8.90.221,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0448,scp.exe -P 2222 ...,tar.exe,8443,10.6.208.189,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0449,curl.exe -s ...,python3.exe,9001,10.25.53.209,c2|beacon,high,C2,synthetic-week2
+ALT-0450,MpCmdRun.exe -SignatureUpdate,robocopy.exe,0,10.19.138.44,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0451,mshta.exe ...,mshta.exe,443,10.16.253.231,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0452,reg.exe add ...,sc.exe,445,10.8.222.168,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0453,wmic.exe ...,wmic.exe,135,10.22.83.213,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0454,scp.exe -P 2222 ...,scp.exe,8443,10.18.162.69,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0455,curl.exe -s ...,curl.exe,4443,10.20.204.226,c2|beacon,high,C2,synthetic-week2
+ALT-0456,git.exe pull ...,robocopy.exe,0,10.14.244.125,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0457,powershell.exe -enc ...,powershell.exe,80,10.20.171.179,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0458,rundll32.exe ...,sc.exe,135,10.13.212.55,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0459,ssh.exe ...,ssh.exe,22,10.10.141.148,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0460,scp.exe -P 2222 ...,curl.exe,443,10.1.26.161,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0461,powershell.exe -c ...,powershell.exe,9001,10.14.117.1,c2|beacon,critical,C2,synthetic-week2
+ALT-0462,wuauclt.exe /DetectNow,wuauclt.exe,0,10.5.224.239,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0463,powershell.exe -enc ...,mshta.exe,443,10.2.96.171,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0464,rundll32.exe ...,sc.exe,389,10.23.180.194,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0465,mstsc.exe ...,psexec.exe,445,10.0.55.123,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0466,rclone.exe copy ...,rclone.exe,21,10.0.3.179,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0467,powershell.exe -c ...,curl.exe,9001,10.15.19.59,c2|beacon,critical,C2,synthetic-week2
+ALT-0468,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,443,10.10.95.226,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0469,cmd.exe /c ...,wscript.exe,8080,10.20.174.37,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0470,rundll32.exe ...,reg.exe,0,10.11.185.55,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0471,mstsc.exe ...,mstsc.exe,135,10.2.230.26,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0472,tar.exe -czf ...,scp.exe,2222,10.13.81.203,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0473,python3.exe -c ...,svchost.exe,4443,10.7.142.154,c2|beacon,critical,C2,synthetic-week2
+ALT-0474,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.16.156.131,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0475,wscript.exe ...,mshta.exe,4444,10.25.230.204,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0476,sc.exe config ...,sc.exe,445,10.7.128.164,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0477,psexec.exe ...,ssh.exe,22,10.4.100.221,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0478,scp.exe -P 2222 ...,curl.exe,8443,10.24.121.245,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0479,powershell.exe -c ...,powershell.exe,4443,10.8.56.11,c2|beacon,high,C2,synthetic-week2
+ALT-0480,git.exe pull ...,robocopy.exe,9418,10.13.180.103,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0481,cmd.exe /c ...,mshta.exe,4444,10.9.21.131,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0482,reg.exe add ...,schtasks.exe,0,10.18.163.196,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0483,ssh.exe ...,mstsc.exe,135,10.1.63.23,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0484,tar.exe -czf ...,scp.exe,443,10.9.171.190,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0485,powershell.exe -c ...,powershell.exe,9001,10.22.3.42,c2|beacon,critical,C2,synthetic-week2
+ALT-0486,robocopy.exe ...,robocopy.exe,80,10.11.33.192,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0487,powershell.exe -enc ...,powershell.exe,443,10.25.110.70,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0488,schtasks.exe /create ...,rundll32.exe,0,10.14.131.93,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0489,mstsc.exe ...,wmic.exe,22,10.5.66.198,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0490,tar.exe -czf ...,rclone.exe,443,10.1.220.221,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0491,python3.exe -c ...,powershell.exe,8081,10.11.99.236,c2|beacon,high,C2,synthetic-week2
+ALT-0492,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.7.83.64,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0493,mshta.exe ...,mshta.exe,4444,10.18.96.31,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0494,reg.exe add ...,reg.exe,445,10.12.18.225,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0495,ssh.exe ...,ssh.exe,22,10.2.142.117,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0496,curl.exe -X POST ...,rclone.exe,2222,10.18.201.78,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0497,curl.exe -s ...,svchost.exe,8081,10.24.199.51,c2|beacon,high,C2,synthetic-week2
+ALT-0498,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.0.60.139,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0499,powershell.exe -enc ...,mshta.exe,4444,10.24.169.97,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0500,rundll32.exe ...,reg.exe,135,10.13.126.247,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0501,wmic.exe ...,ssh.exe,445,10.1.236.60,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0502,scp.exe -P 2222 ...,curl.exe,21,10.23.22.149,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0503,python3.exe -c ...,curl.exe,4443,10.18.146.16,c2|beacon,critical,C2,synthetic-week2
+ALT-0504,wuauclt.exe /DetectNow,wuauclt.exe,0,10.8.218.81,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0505,mshta.exe ...,mshta.exe,80,10.8.60.20,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0506,reg.exe add ...,rundll32.exe,135,10.3.43.116,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0507,ssh.exe ...,mstsc.exe,445,10.17.92.247,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0508,scp.exe -P 2222 ...,curl.exe,21,10.8.219.31,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0509,python3.exe -c ...,svchost.exe,4443,10.6.214.220,c2|beacon,critical,C2,synthetic-week2
+ALT-0510,wuauclt.exe /DetectNow,MpCmdRun.exe,80,10.11.102.132,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0511,mshta.exe ...,mshta.exe,8080,10.0.244.104,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0512,reg.exe add ...,rundll32.exe,0,10.3.206.204,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0513,psexec.exe ...,psexec.exe,445,10.24.252.57,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0514,rclone.exe copy ...,scp.exe,2222,10.21.162.241,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0515,svchost.exe -k ...,powershell.exe,4443,10.2.51.232,c2|beacon,critical,C2,synthetic-week2
+ALT-0516,wuauclt.exe /DetectNow,MpCmdRun.exe,0,10.3.11.242,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0517,powershell.exe -enc ...,cmd.exe,80,10.23.102.128,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0518,sc.exe config ...,sc.exe,135,10.11.55.233,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0519,ssh.exe ...,ssh.exe,3389,10.4.9.158,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0520,rclone.exe copy ...,curl.exe,21,10.13.226.141,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0521,powershell.exe -c ...,powershell.exe,443,10.12.36.108,c2|beacon,high,C2,synthetic-week2
+ALT-0522,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.25.183.92,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0523,wscript.exe ...,mshta.exe,443,10.12.70.47,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0524,schtasks.exe /create ...,reg.exe,445,10.25.200.72,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0525,mstsc.exe ...,ssh.exe,135,10.5.26.64,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0526,rclone.exe copy ...,curl.exe,443,10.24.243.57,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0527,svchost.exe -k ...,python3.exe,9001,10.7.152.82,c2|beacon,critical,C2,synthetic-week2
+ALT-0528,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.18.243.49,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0529,mshta.exe ...,cmd.exe,80,10.1.24.15,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0530,reg.exe add ...,rundll32.exe,0,10.0.85.235,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0531,wmic.exe ...,ssh.exe,135,10.25.217.223,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0532,tar.exe -czf ...,tar.exe,8443,10.18.181.235,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0533,powershell.exe -c ...,svchost.exe,4443,10.11.181.242,c2|beacon,critical,C2,synthetic-week2
+ALT-0534,MpCmdRun.exe -SignatureUpdate,robocopy.exe,0,10.10.35.250,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0535,wscript.exe ...,wscript.exe,443,10.5.182.248,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0536,reg.exe add ...,reg.exe,0,10.9.188.177,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0537,wmic.exe ...,wmic.exe,445,10.22.243.147,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0538,tar.exe -czf ...,rclone.exe,2222,10.25.248.157,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0539,powershell.exe -c ...,curl.exe,9001,10.10.191.20,c2|beacon,high,C2,synthetic-week2
+ALT-0540,robocopy.exe ...,robocopy.exe,80,10.20.227.247,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0541,mshta.exe ...,wscript.exe,4444,10.8.54.64,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0542,schtasks.exe /create ...,schtasks.exe,445,10.23.1.13,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0543,mstsc.exe ...,mstsc.exe,135,10.13.127.226,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0544,curl.exe -X POST ...,scp.exe,443,10.15.202.222,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0545,python3.exe -c ...,curl.exe,4443,10.25.217.9,c2|beacon,critical,C2,synthetic-week2
+ALT-0546,MpCmdRun.exe -SignatureUpdate,robocopy.exe,0,10.3.19.88,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0547,wscript.exe ...,cmd.exe,4444,10.17.242.230,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0548,schtasks.exe /create ...,sc.exe,445,10.13.242.168,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0549,mstsc.exe ...,wmic.exe,445,10.3.85.53,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0550,scp.exe -P 2222 ...,curl.exe,2222,10.9.61.25,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0551,curl.exe -s ...,curl.exe,9001,10.1.93.1,c2|beacon,critical,C2,synthetic-week2
+ALT-0552,MpCmdRun.exe -SignatureUpdate,robocopy.exe,9418,10.6.25.7,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0553,cmd.exe /c ...,mshta.exe,4444,10.15.217.30,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0554,sc.exe config ...,sc.exe,0,10.21.68.24,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0555,wmic.exe ...,ssh.exe,3389,10.11.48.115,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0556,curl.exe -X POST ...,scp.exe,21,10.8.58.215,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0557,powershell.exe -c ...,python3.exe,4443,10.2.172.89,c2|beacon,critical,C2,synthetic-week2
+ALT-0558,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.16.108.248,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0559,wscript.exe ...,cmd.exe,80,10.9.21.102,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0560,reg.exe add ...,rundll32.exe,0,10.5.243.252,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0561,wmic.exe ...,wmic.exe,135,10.1.109.21,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0562,scp.exe -P 2222 ...,rclone.exe,8443,10.19.67.82,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0563,powershell.exe -c ...,curl.exe,8081,10.17.84.220,c2|beacon,critical,C2,synthetic-week2
+ALT-0564,git.exe pull ...,MpCmdRun.exe,9418,10.3.107.39,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0565,powershell.exe -enc ...,powershell.exe,4444,10.25.74.223,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0566,sc.exe config ...,schtasks.exe,0,10.20.125.147,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0567,psexec.exe ...,wmic.exe,22,10.12.37.159,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0568,scp.exe -P 2222 ...,tar.exe,21,10.10.177.61,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0569,curl.exe -s ...,svchost.exe,443,10.0.87.210,c2|beacon,critical,C2,synthetic-week2
+ALT-0570,robocopy.exe ...,robocopy.exe,9418,10.22.176.26,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0571,cmd.exe /c ...,mshta.exe,80,10.24.212.83,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0572,sc.exe config ...,rundll32.exe,135,10.14.55.234,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0573,mstsc.exe ...,ssh.exe,445,10.16.203.41,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0574,curl.exe -X POST ...,scp.exe,8443,10.24.218.135,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0575,python3.exe -c ...,python3.exe,9001,10.1.64.9,c2|beacon,critical,C2,synthetic-week2
+ALT-0576,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.8.95.211,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0577,wscript.exe ...,powershell.exe,4444,10.7.96.126,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0578,reg.exe add ...,sc.exe,389,10.11.42.215,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0579,psexec.exe ...,ssh.exe,445,10.12.13.42,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0580,rclone.exe copy ...,rclone.exe,8443,10.21.53.69,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0581,powershell.exe -c ...,powershell.exe,8081,10.4.166.45,c2|beacon,high,C2,synthetic-week2
+ALT-0582,wuauclt.exe /DetectNow,robocopy.exe,0,10.22.248.182,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0583,mshta.exe ...,wscript.exe,80,10.11.118.65,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0584,sc.exe config ...,schtasks.exe,0,10.18.27.2,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0585,ssh.exe ...,ssh.exe,445,10.15.17.87,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0586,curl.exe -X POST ...,curl.exe,2222,10.20.183.244,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0587,python3.exe -c ...,python3.exe,9001,10.1.207.220,c2|beacon,critical,C2,synthetic-week2
+ALT-0588,robocopy.exe ...,wuauclt.exe,443,10.20.128.76,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0589,wscript.exe ...,wscript.exe,80,10.23.10.150,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0590,schtasks.exe /create ...,reg.exe,0,10.21.92.130,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0591,wmic.exe ...,wmic.exe,22,10.3.121.33,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0592,curl.exe -X POST ...,rclone.exe,2222,10.20.23.57,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0593,python3.exe -c ...,svchost.exe,8081,10.25.228.85,c2|beacon,critical,C2,synthetic-week2
+ALT-0594,robocopy.exe ...,robocopy.exe,9418,10.3.121.14,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0595,powershell.exe -enc ...,wscript.exe,8080,10.16.31.223,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0596,schtasks.exe /create ...,sc.exe,445,10.4.36.52,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0597,mstsc.exe ...,mstsc.exe,135,10.10.221.184,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0598,tar.exe -czf ...,scp.exe,2222,10.20.253.46,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0599,powershell.exe -c ...,powershell.exe,8081,10.8.54.195,c2|beacon,high,C2,synthetic-week2
+ALT-0600,wuauclt.exe /DetectNow,git.exe,443,10.4.158.112,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0601,wscript.exe ...,wscript.exe,80,10.15.99.2,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0602,reg.exe add ...,schtasks.exe,445,10.10.194.214,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0603,psexec.exe ...,psexec.exe,135,10.7.178.225,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0604,curl.exe -X POST ...,rclone.exe,443,10.12.129.151,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0605,python3.exe -c ...,powershell.exe,4443,10.9.243.75,c2|beacon,critical,C2,synthetic-week2
+ALT-0606,robocopy.exe ...,git.exe,80,10.10.231.126,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0607,cmd.exe /c ...,cmd.exe,80,10.0.59.58,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0608,reg.exe add ...,rundll32.exe,135,10.3.94.183,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0609,mstsc.exe ...,ssh.exe,445,10.19.13.170,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0610,tar.exe -czf ...,tar.exe,443,10.13.114.98,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0611,svchost.exe -k ...,curl.exe,9001,10.6.178.176,c2|beacon,high,C2,synthetic-week2
+ALT-0612,robocopy.exe ...,git.exe,443,10.21.134.70,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0613,cmd.exe /c ...,wscript.exe,4444,10.16.185.159,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0614,schtasks.exe /create ...,rundll32.exe,445,10.15.51.156,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0615,ssh.exe ...,wmic.exe,22,10.22.105.76,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0616,tar.exe -czf ...,scp.exe,8443,10.22.239.124,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0617,python3.exe -c ...,powershell.exe,4443,10.21.23.233,c2|beacon,high,C2,synthetic-week2
+ALT-0618,git.exe pull ...,wuauclt.exe,443,10.24.131.20,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0619,powershell.exe -enc ...,mshta.exe,8080,10.14.254.251,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0620,schtasks.exe /create ...,sc.exe,445,10.3.209.45,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0621,ssh.exe ...,ssh.exe,22,10.13.190.30,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0622,tar.exe -czf ...,tar.exe,8443,10.21.166.44,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0623,svchost.exe -k ...,curl.exe,443,10.23.24.96,c2|beacon,critical,C2,synthetic-week2
+ALT-0624,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.12.247.117,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0625,wscript.exe ...,wscript.exe,80,10.20.227.205,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0626,rundll32.exe ...,reg.exe,445,10.5.27.107,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0627,mstsc.exe ...,wmic.exe,3389,10.24.92.157,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0628,rclone.exe copy ...,scp.exe,21,10.3.228.106,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0629,powershell.exe -c ...,powershell.exe,443,10.20.81.4,c2|beacon,high,C2,synthetic-week2
+ALT-0630,robocopy.exe ...,MpCmdRun.exe,9418,10.21.187.64,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0631,mshta.exe ...,wscript.exe,8080,10.17.229.253,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0632,rundll32.exe ...,reg.exe,0,10.15.223.43,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0633,mstsc.exe ...,ssh.exe,135,10.10.249.72,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0634,rclone.exe copy ...,scp.exe,21,10.7.21.118,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0635,curl.exe -s ...,powershell.exe,8081,10.14.81.31,c2|beacon,critical,C2,synthetic-week2
+ALT-0636,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,9418,10.13.10.143,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0637,powershell.exe -enc ...,powershell.exe,443,10.16.144.53,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0638,schtasks.exe /create ...,schtasks.exe,445,10.7.217.117,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0639,mstsc.exe ...,ssh.exe,3389,10.3.25.195,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0640,rclone.exe copy ...,tar.exe,2222,10.11.213.163,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0641,svchost.exe -k ...,powershell.exe,4443,10.5.127.36,c2|beacon,critical,C2,synthetic-week2
+ALT-0642,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.6.31.239,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0643,cmd.exe /c ...,wscript.exe,8080,10.22.87.28,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0644,rundll32.exe ...,rundll32.exe,0,10.14.169.151,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0645,mstsc.exe ...,psexec.exe,445,10.17.240.111,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0646,scp.exe -P 2222 ...,rclone.exe,8443,10.23.209.33,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0647,curl.exe -s ...,svchost.exe,8081,10.13.251.156,c2|beacon,high,C2,synthetic-week2
+ALT-0648,robocopy.exe ...,git.exe,0,10.9.116.207,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0649,cmd.exe /c ...,wscript.exe,443,10.22.141.221,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0650,reg.exe add ...,reg.exe,135,10.19.183.75,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0651,wmic.exe ...,wmic.exe,22,10.22.30.195,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0652,scp.exe -P 2222 ...,scp.exe,2222,10.13.207.4,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0653,powershell.exe -c ...,curl.exe,9001,10.1.172.15,c2|beacon,high,C2,synthetic-week2
+ALT-0654,robocopy.exe ...,wuauclt.exe,0,10.21.65.38,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0655,mshta.exe ...,cmd.exe,4444,10.11.209.116,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0656,reg.exe add ...,sc.exe,135,10.16.201.204,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0657,psexec.exe ...,mstsc.exe,3389,10.13.245.202,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0658,curl.exe -X POST ...,tar.exe,443,10.23.65.52,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0659,python3.exe -c ...,svchost.exe,9001,10.24.186.247,c2|beacon,high,C2,synthetic-week2
+ALT-0660,robocopy.exe ...,git.exe,80,10.21.20.48,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0661,powershell.exe -enc ...,wscript.exe,4444,10.13.72.143,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0662,reg.exe add ...,reg.exe,389,10.0.85.120,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0663,psexec.exe ...,wmic.exe,22,10.19.14.199,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0664,curl.exe -X POST ...,scp.exe,2222,10.2.201.182,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0665,python3.exe -c ...,python3.exe,4443,10.25.130.41,c2|beacon,critical,C2,synthetic-week2
+ALT-0666,git.exe pull ...,MpCmdRun.exe,0,10.7.227.55,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0667,mshta.exe ...,mshta.exe,443,10.9.56.244,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0668,rundll32.exe ...,rundll32.exe,389,10.14.62.232,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0669,psexec.exe ...,ssh.exe,3389,10.25.242.30,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0670,curl.exe -X POST ...,curl.exe,443,10.16.211.198,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0671,curl.exe -s ...,curl.exe,4443,10.9.230.167,c2|beacon,high,C2,synthetic-week2
+ALT-0672,robocopy.exe ...,MpCmdRun.exe,443,10.5.249.245,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0673,powershell.exe -enc ...,powershell.exe,8080,10.21.162.199,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0674,sc.exe config ...,rundll32.exe,135,10.17.213.180,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0675,psexec.exe ...,wmic.exe,445,10.14.184.85,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0676,tar.exe -czf ...,tar.exe,443,10.5.204.65,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0677,python3.exe -c ...,svchost.exe,8081,10.12.116.162,c2|beacon,critical,C2,synthetic-week2
+ALT-0678,git.exe pull ...,robocopy.exe,443,10.12.173.31,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0679,powershell.exe -enc ...,powershell.exe,4444,10.22.218.19,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0680,rundll32.exe ...,schtasks.exe,389,10.19.23.73,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0681,mstsc.exe ...,mstsc.exe,445,10.15.41.137,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0682,rclone.exe copy ...,scp.exe,2222,10.20.37.77,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0683,powershell.exe -c ...,python3.exe,4443,10.1.2.147,c2|beacon,critical,C2,synthetic-week2
+ALT-0684,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.23.190.232,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0685,mshta.exe ...,cmd.exe,80,10.20.218.132,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0686,reg.exe add ...,reg.exe,135,10.19.214.65,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0687,psexec.exe ...,wmic.exe,445,10.24.239.254,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0688,scp.exe -P 2222 ...,tar.exe,2222,10.21.18.65,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0689,python3.exe -c ...,curl.exe,443,10.11.33.172,c2|beacon,high,C2,synthetic-week2
+ALT-0690,MpCmdRun.exe -SignatureUpdate,robocopy.exe,443,10.6.82.125,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0691,mshta.exe ...,mshta.exe,8080,10.18.146.94,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0692,sc.exe config ...,reg.exe,445,10.10.64.202,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0693,mstsc.exe ...,ssh.exe,22,10.4.174.188,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0694,scp.exe -P 2222 ...,scp.exe,21,10.11.199.79,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0695,powershell.exe -c ...,python3.exe,4443,10.8.220.212,c2|beacon,high,C2,synthetic-week2
+ALT-0696,wuauclt.exe /DetectNow,robocopy.exe,443,10.23.20.229,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0697,powershell.exe -enc ...,wscript.exe,8080,10.1.142.67,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0698,reg.exe add ...,schtasks.exe,0,10.7.229.198,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0699,wmic.exe ...,mstsc.exe,445,10.12.94.129,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0700,rclone.exe copy ...,rclone.exe,8443,10.14.41.46,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0701,curl.exe -s ...,svchost.exe,4443,10.7.195.125,c2|beacon,high,C2,synthetic-week2
+ALT-0702,MpCmdRun.exe -SignatureUpdate,robocopy.exe,0,10.7.11.172,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0703,mshta.exe ...,wscript.exe,80,10.14.226.12,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0704,schtasks.exe /create ...,rundll32.exe,389,10.23.68.149,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0705,mstsc.exe ...,mstsc.exe,22,10.18.168.230,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0706,curl.exe -X POST ...,scp.exe,8443,10.16.104.91,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0707,curl.exe -s ...,curl.exe,4443,10.16.226.36,c2|beacon,critical,C2,synthetic-week2
+ALT-0708,wuauclt.exe /DetectNow,wuauclt.exe,443,10.16.165.72,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0709,cmd.exe /c ...,cmd.exe,8080,10.11.155.184,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0710,reg.exe add ...,sc.exe,389,10.23.30.124,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0711,mstsc.exe ...,wmic.exe,135,10.20.214.106,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0712,rclone.exe copy ...,tar.exe,8443,10.18.152.42,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0713,powershell.exe -c ...,python3.exe,4443,10.5.67.237,c2|beacon,high,C2,synthetic-week2
+ALT-0714,git.exe pull ...,MpCmdRun.exe,0,10.2.56.115,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0715,wscript.exe ...,wscript.exe,8080,10.7.213.106,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0716,reg.exe add ...,schtasks.exe,135,10.23.176.88,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0717,psexec.exe ...,wmic.exe,3389,10.12.34.28,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0718,rclone.exe copy ...,scp.exe,8443,10.19.25.46,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0719,powershell.exe -c ...,powershell.exe,4443,10.15.169.34,c2|beacon,high,C2,synthetic-week2
+ALT-0720,git.exe pull ...,git.exe,0,10.1.179.136,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0721,cmd.exe /c ...,wscript.exe,80,10.11.151.206,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0722,sc.exe config ...,reg.exe,389,10.15.197.60,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0723,ssh.exe ...,mstsc.exe,22,10.6.2.182,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0724,tar.exe -czf ...,tar.exe,443,10.12.168.53,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0725,curl.exe -s ...,svchost.exe,4443,10.4.110.167,c2|beacon,critical,C2,synthetic-week2
+ALT-0726,robocopy.exe ...,git.exe,0,10.19.71.254,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0727,wscript.exe ...,cmd.exe,80,10.17.201.143,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0728,reg.exe add ...,schtasks.exe,0,10.8.254.79,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0729,mstsc.exe ...,wmic.exe,445,10.23.59.115,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0730,rclone.exe copy ...,tar.exe,8443,10.16.103.202,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0731,powershell.exe -c ...,python3.exe,8081,10.20.2.206,c2|beacon,high,C2,synthetic-week2
+ALT-0732,wuauclt.exe /DetectNow,git.exe,9418,10.2.17.68,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0733,mshta.exe ...,powershell.exe,4444,10.23.99.239,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0734,schtasks.exe /create ...,rundll32.exe,135,10.20.127.113,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0735,wmic.exe ...,ssh.exe,135,10.1.201.154,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0736,rclone.exe copy ...,rclone.exe,443,10.11.62.168,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0737,python3.exe -c ...,powershell.exe,443,10.24.103.91,c2|beacon,critical,C2,synthetic-week2
+ALT-0738,git.exe pull ...,wuauclt.exe,443,10.23.181.18,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0739,mshta.exe ...,mshta.exe,443,10.8.58.156,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0740,sc.exe config ...,sc.exe,445,10.8.45.105,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0741,psexec.exe ...,ssh.exe,22,10.3.206.132,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0742,curl.exe -X POST ...,scp.exe,21,10.18.124.198,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0743,svchost.exe -k ...,curl.exe,8081,10.18.221.8,c2|beacon,critical,C2,synthetic-week2
+ALT-0744,MpCmdRun.exe -SignatureUpdate,robocopy.exe,443,10.12.163.202,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0745,cmd.exe /c ...,mshta.exe,80,10.11.133.138,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0746,schtasks.exe /create ...,reg.exe,389,10.2.103.173,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0747,psexec.exe ...,wmic.exe,3389,10.10.91.56,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0748,curl.exe -X POST ...,rclone.exe,8443,10.15.189.52,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0749,python3.exe -c ...,svchost.exe,9001,10.7.52.214,c2|beacon,high,C2,synthetic-week2
+ALT-0750,robocopy.exe ...,wuauclt.exe,443,10.3.236.21,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0751,wscript.exe ...,powershell.exe,4444,10.15.96.159,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0752,sc.exe config ...,schtasks.exe,0,10.5.253.196,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0753,mstsc.exe ...,wmic.exe,135,10.1.135.205,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0754,scp.exe -P 2222 ...,tar.exe,2222,10.12.221.176,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0755,curl.exe -s ...,powershell.exe,8081,10.10.177.3,c2|beacon,high,C2,synthetic-week2
+ALT-0756,wuauclt.exe /DetectNow,git.exe,443,10.10.93.157,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0757,cmd.exe /c ...,mshta.exe,8080,10.8.121.246,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0758,schtasks.exe /create ...,reg.exe,0,10.13.54.108,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0759,ssh.exe ...,mstsc.exe,22,10.14.47.147,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0760,rclone.exe copy ...,tar.exe,2222,10.25.61.143,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0761,curl.exe -s ...,python3.exe,9001,10.25.246.190,c2|beacon,high,C2,synthetic-week2
+ALT-0762,git.exe pull ...,MpCmdRun.exe,80,10.13.128.35,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0763,mshta.exe ...,wscript.exe,443,10.8.144.220,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0764,sc.exe config ...,rundll32.exe,135,10.1.56.209,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0765,mstsc.exe ...,psexec.exe,3389,10.23.86.67,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0766,curl.exe -X POST ...,curl.exe,2222,10.0.106.32,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0767,python3.exe -c ...,python3.exe,443,10.11.84.173,c2|beacon,critical,C2,synthetic-week2
+ALT-0768,git.exe pull ...,MpCmdRun.exe,9418,10.19.74.119,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0769,cmd.exe /c ...,cmd.exe,443,10.13.162.157,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0770,rundll32.exe ...,rundll32.exe,135,10.10.59.81,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0771,ssh.exe ...,ssh.exe,3389,10.8.228.114,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0772,scp.exe -P 2222 ...,scp.exe,8443,10.5.219.6,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0773,python3.exe -c ...,svchost.exe,4443,10.6.43.102,c2|beacon,high,C2,synthetic-week2
+ALT-0774,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,9418,10.17.14.7,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0775,powershell.exe -enc ...,powershell.exe,443,10.19.40.22,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0776,schtasks.exe /create ...,reg.exe,135,10.23.73.114,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0777,wmic.exe ...,wmic.exe,445,10.1.170.92,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0778,scp.exe -P 2222 ...,scp.exe,2222,10.17.114.35,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0779,curl.exe -s ...,curl.exe,443,10.11.124.139,c2|beacon,high,C2,synthetic-week2
+ALT-0780,MpCmdRun.exe -SignatureUpdate,git.exe,0,10.11.106.67,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0781,mshta.exe ...,powershell.exe,4444,10.16.209.195,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0782,schtasks.exe /create ...,schtasks.exe,0,10.17.3.177,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0783,mstsc.exe ...,ssh.exe,445,10.24.111.205,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0784,rclone.exe copy ...,tar.exe,2222,10.6.106.226,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0785,curl.exe -s ...,python3.exe,9001,10.22.189.166,c2|beacon,critical,C2,synthetic-week2
+ALT-0786,git.exe pull ...,wuauclt.exe,0,10.2.109.161,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0787,mshta.exe ...,mshta.exe,443,10.13.49.219,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0788,reg.exe add ...,reg.exe,389,10.3.164.117,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0789,ssh.exe ...,mstsc.exe,135,10.10.5.39,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0790,tar.exe -czf ...,rclone.exe,443,10.9.69.33,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0791,powershell.exe -c ...,python3.exe,4443,10.4.4.127,c2|beacon,high,C2,synthetic-week2
+ALT-0792,robocopy.exe ...,git.exe,0,10.25.205.128,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0793,wscript.exe ...,powershell.exe,443,10.2.216.193,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0794,rundll32.exe ...,schtasks.exe,0,10.2.140.121,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0795,wmic.exe ...,ssh.exe,3389,10.0.32.250,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0796,rclone.exe copy ...,scp.exe,21,10.7.189.9,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0797,curl.exe -s ...,powershell.exe,9001,10.15.100.175,c2|beacon,critical,C2,synthetic-week2
+ALT-0798,robocopy.exe ...,wuauclt.exe,443,10.23.240.141,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0799,powershell.exe -enc ...,mshta.exe,80,10.20.77.51,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0800,rundll32.exe ...,reg.exe,445,10.7.163.112,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0801,psexec.exe ...,wmic.exe,22,10.18.31.102,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0802,tar.exe -czf ...,tar.exe,21,10.22.153.40,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0803,powershell.exe -c ...,python3.exe,9001,10.15.24.176,c2|beacon,critical,C2,synthetic-week2
+ALT-0804,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,0,10.20.40.180,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0805,powershell.exe -enc ...,cmd.exe,80,10.7.82.252,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0806,sc.exe config ...,reg.exe,445,10.22.97.92,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0807,ssh.exe ...,psexec.exe,3389,10.22.113.144,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0808,scp.exe -P 2222 ...,rclone.exe,8443,10.17.90.83,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0809,svchost.exe -k ...,python3.exe,4443,10.16.40.116,c2|beacon,critical,C2,synthetic-week2
+ALT-0810,robocopy.exe ...,robocopy.exe,9418,10.0.199.164,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0811,wscript.exe ...,cmd.exe,4444,10.19.220.94,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0812,schtasks.exe /create ...,rundll32.exe,0,10.6.135.175,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0813,wmic.exe ...,ssh.exe,22,10.13.165.83,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0814,tar.exe -czf ...,tar.exe,443,10.4.46.224,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0815,python3.exe -c ...,powershell.exe,8081,10.6.26.9,c2|beacon,critical,C2,synthetic-week2
+ALT-0816,git.exe pull ...,robocopy.exe,443,10.11.57.156,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0817,powershell.exe -enc ...,powershell.exe,8080,10.20.126.238,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0818,sc.exe config ...,rundll32.exe,389,10.17.191.241,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0819,ssh.exe ...,psexec.exe,22,10.16.11.188,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0820,curl.exe -X POST ...,tar.exe,8443,10.16.25.26,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0821,curl.exe -s ...,python3.exe,9001,10.16.169.64,c2|beacon,high,C2,synthetic-week2
+ALT-0822,git.exe pull ...,MpCmdRun.exe,0,10.21.118.180,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0823,wscript.exe ...,powershell.exe,8080,10.25.47.141,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0824,schtasks.exe /create ...,reg.exe,0,10.11.232.81,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0825,ssh.exe ...,mstsc.exe,3389,10.23.83.156,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0826,rclone.exe copy ...,scp.exe,2222,10.11.247.116,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0827,curl.exe -s ...,powershell.exe,4443,10.9.153.5,c2|beacon,high,C2,synthetic-week2
+ALT-0828,robocopy.exe ...,MpCmdRun.exe,0,10.7.55.220,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0829,powershell.exe -enc ...,mshta.exe,8080,10.3.10.118,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0830,reg.exe add ...,reg.exe,389,10.11.228.150,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0831,wmic.exe ...,ssh.exe,22,10.2.147.103,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0832,rclone.exe copy ...,tar.exe,2222,10.25.124.45,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0833,powershell.exe -c ...,svchost.exe,4443,10.23.207.148,c2|beacon,critical,C2,synthetic-week2
+ALT-0834,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,0,10.11.226.210,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0835,wscript.exe ...,powershell.exe,8080,10.23.168.218,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0836,sc.exe config ...,rundll32.exe,389,10.16.11.82,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0837,ssh.exe ...,wmic.exe,135,10.1.173.188,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0838,scp.exe -P 2222 ...,tar.exe,8443,10.13.75.202,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0839,python3.exe -c ...,python3.exe,443,10.2.122.147,c2|beacon,high,C2,synthetic-week2
+ALT-0840,git.exe pull ...,robocopy.exe,443,10.12.129.112,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0841,cmd.exe /c ...,cmd.exe,80,10.17.51.125,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0842,reg.exe add ...,reg.exe,135,10.2.69.199,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0843,ssh.exe ...,psexec.exe,445,10.21.106.109,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0844,curl.exe -X POST ...,rclone.exe,2222,10.11.153.168,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0845,svchost.exe -k ...,python3.exe,443,10.19.211.254,c2|beacon,critical,C2,synthetic-week2
+ALT-0846,wuauclt.exe /DetectNow,git.exe,443,10.7.52.176,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0847,cmd.exe /c ...,powershell.exe,4444,10.23.14.63,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0848,schtasks.exe /create ...,rundll32.exe,389,10.22.206.29,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0849,mstsc.exe ...,mstsc.exe,445,10.10.54.190,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0850,rclone.exe copy ...,rclone.exe,2222,10.17.124.160,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0851,powershell.exe -c ...,curl.exe,4443,10.8.44.16,c2|beacon,critical,C2,synthetic-week2
+ALT-0852,wuauclt.exe /DetectNow,robocopy.exe,443,10.14.168.242,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0853,powershell.exe -enc ...,wscript.exe,443,10.21.219.234,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0854,rundll32.exe ...,rundll32.exe,389,10.20.99.60,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0855,psexec.exe ...,ssh.exe,3389,10.19.137.23,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0856,rclone.exe copy ...,scp.exe,443,10.1.64.237,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0857,svchost.exe -k ...,curl.exe,8081,10.23.41.5,c2|beacon,critical,C2,synthetic-week2
+ALT-0858,robocopy.exe ...,robocopy.exe,0,10.7.251.251,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0859,mshta.exe ...,powershell.exe,443,10.12.228.209,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0860,schtasks.exe /create ...,reg.exe,135,10.10.230.101,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0861,psexec.exe ...,mstsc.exe,135,10.13.62.147,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0862,scp.exe -P 2222 ...,curl.exe,2222,10.14.139.34,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0863,python3.exe -c ...,python3.exe,9001,10.9.177.181,c2|beacon,high,C2,synthetic-week2
+ALT-0864,git.exe pull ...,wuauclt.exe,80,10.10.18.143,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0865,powershell.exe -enc ...,cmd.exe,443,10.4.187.8,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0866,sc.exe config ...,sc.exe,389,10.14.191.240,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0867,wmic.exe ...,wmic.exe,445,10.4.48.7,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0868,curl.exe -X POST ...,rclone.exe,8443,10.7.176.7,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0869,powershell.exe -c ...,curl.exe,9001,10.16.217.155,c2|beacon,critical,C2,synthetic-week2
+ALT-0870,robocopy.exe ...,wuauclt.exe,9418,10.15.122.36,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0871,cmd.exe /c ...,cmd.exe,4444,10.13.196.249,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0872,schtasks.exe /create ...,sc.exe,135,10.23.172.253,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0873,wmic.exe ...,psexec.exe,135,10.14.222.158,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0874,curl.exe -X POST ...,scp.exe,8443,10.13.104.199,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0875,curl.exe -s ...,svchost.exe,8081,10.19.241.191,c2|beacon,high,C2,synthetic-week2
+ALT-0876,MpCmdRun.exe -SignatureUpdate,git.exe,9418,10.1.225.63,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0877,wscript.exe ...,powershell.exe,80,10.16.196.162,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0878,reg.exe add ...,schtasks.exe,0,10.12.227.78,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0879,mstsc.exe ...,wmic.exe,3389,10.9.157.236,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0880,rclone.exe copy ...,scp.exe,21,10.2.185.129,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0881,python3.exe -c ...,python3.exe,8081,10.13.83.116,c2|beacon,high,C2,synthetic-week2
+ALT-0882,wuauclt.exe /DetectNow,git.exe,80,10.14.24.65,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0883,cmd.exe /c ...,powershell.exe,4444,10.3.181.116,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0884,rundll32.exe ...,sc.exe,135,10.12.141.98,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0885,wmic.exe ...,ssh.exe,135,10.5.223.38,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0886,tar.exe -czf ...,scp.exe,2222,10.9.187.197,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0887,svchost.exe -k ...,python3.exe,4443,10.4.246.52,c2|beacon,high,C2,synthetic-week2
+ALT-0888,robocopy.exe ...,MpCmdRun.exe,9418,10.15.219.128,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0889,powershell.exe -enc ...,wscript.exe,8080,10.6.151.169,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0890,sc.exe config ...,sc.exe,0,10.2.154.154,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0891,wmic.exe ...,ssh.exe,135,10.1.48.38,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0892,curl.exe -X POST ...,tar.exe,8443,10.1.171.148,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0893,svchost.exe -k ...,powershell.exe,4443,10.3.107.46,c2|beacon,high,C2,synthetic-week2
+ALT-0894,robocopy.exe ...,wuauclt.exe,9418,10.23.149.93,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0895,powershell.exe -enc ...,mshta.exe,443,10.11.230.98,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0896,sc.exe config ...,rundll32.exe,389,10.15.35.32,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0897,ssh.exe ...,mstsc.exe,135,10.22.54.157,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0898,tar.exe -czf ...,tar.exe,21,10.23.177.155,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0899,curl.exe -s ...,svchost.exe,443,10.16.148.160,c2|beacon,critical,C2,synthetic-week2
+ALT-0900,wuauclt.exe /DetectNow,git.exe,9418,10.15.207.47,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0901,cmd.exe /c ...,mshta.exe,8080,10.0.31.7,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0902,rundll32.exe ...,reg.exe,0,10.13.12.86,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0903,wmic.exe ...,psexec.exe,135,10.22.73.66,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0904,curl.exe -X POST ...,curl.exe,2222,10.24.2.30,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0905,svchost.exe -k ...,curl.exe,4443,10.5.50.85,c2|beacon,critical,C2,synthetic-week2
+ALT-0906,git.exe pull ...,git.exe,443,10.20.35.124,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0907,wscript.exe ...,mshta.exe,80,10.25.209.106,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0908,schtasks.exe /create ...,schtasks.exe,445,10.6.148.176,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0909,ssh.exe ...,psexec.exe,135,10.8.216.8,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0910,scp.exe -P 2222 ...,rclone.exe,21,10.5.153.30,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0911,svchost.exe -k ...,powershell.exe,443,10.13.23.128,c2|beacon,high,C2,synthetic-week2
+ALT-0912,robocopy.exe ...,git.exe,0,10.6.135.78,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0913,powershell.exe -enc ...,mshta.exe,4444,10.24.52.234,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0914,sc.exe config ...,rundll32.exe,0,10.16.40.49,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0915,mstsc.exe ...,ssh.exe,22,10.4.197.224,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0916,rclone.exe copy ...,rclone.exe,443,10.14.100.183,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0917,powershell.exe -c ...,svchost.exe,4443,10.21.218.153,c2|beacon,high,C2,synthetic-week2
+ALT-0918,robocopy.exe ...,git.exe,443,10.3.134.197,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0919,mshta.exe ...,powershell.exe,443,10.20.229.54,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0920,reg.exe add ...,reg.exe,389,10.8.137.82,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0921,psexec.exe ...,ssh.exe,135,10.5.71.30,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0922,tar.exe -czf ...,rclone.exe,2222,10.17.82.70,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0923,svchost.exe -k ...,python3.exe,9001,10.2.80.157,c2|beacon,critical,C2,synthetic-week2
+ALT-0924,git.exe pull ...,MpCmdRun.exe,80,10.0.121.232,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0925,powershell.exe -enc ...,powershell.exe,80,10.1.23.110,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0926,reg.exe add ...,sc.exe,389,10.9.86.210,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0927,psexec.exe ...,mstsc.exe,135,10.2.209.206,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0928,scp.exe -P 2222 ...,tar.exe,21,10.9.176.165,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0929,curl.exe -s ...,python3.exe,9001,10.4.221.230,c2|beacon,critical,C2,synthetic-week2
+ALT-0930,robocopy.exe ...,git.exe,80,10.22.235.171,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0931,mshta.exe ...,wscript.exe,80,10.0.17.122,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0932,schtasks.exe /create ...,sc.exe,0,10.5.73.197,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0933,wmic.exe ...,psexec.exe,3389,10.22.204.28,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0934,tar.exe -czf ...,curl.exe,21,10.12.152.106,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0935,python3.exe -c ...,python3.exe,8081,10.12.17.88,c2|beacon,high,C2,synthetic-week2
+ALT-0936,git.exe pull ...,git.exe,0,10.17.178.61,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0937,powershell.exe -enc ...,wscript.exe,4444,10.18.153.119,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0938,rundll32.exe ...,sc.exe,135,10.9.245.104,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0939,psexec.exe ...,mstsc.exe,22,10.15.166.170,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0940,tar.exe -czf ...,rclone.exe,8443,10.18.232.194,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0941,python3.exe -c ...,python3.exe,8081,10.17.75.100,c2|beacon,critical,C2,synthetic-week2
+ALT-0942,wuauclt.exe /DetectNow,wuauclt.exe,0,10.9.146.204,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0943,mshta.exe ...,wscript.exe,443,10.2.150.3,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0944,reg.exe add ...,schtasks.exe,445,10.11.231.141,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0945,psexec.exe ...,ssh.exe,445,10.9.222.8,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0946,scp.exe -P 2222 ...,scp.exe,2222,10.22.98.104,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0947,curl.exe -s ...,python3.exe,9001,10.15.36.49,c2|beacon,critical,C2,synthetic-week2
+ALT-0948,robocopy.exe ...,git.exe,80,10.9.224.172,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0949,cmd.exe /c ...,powershell.exe,4444,10.20.5.37,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0950,sc.exe config ...,reg.exe,445,10.4.165.207,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0951,mstsc.exe ...,mstsc.exe,135,10.14.131.109,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0952,scp.exe -P 2222 ...,scp.exe,2222,10.7.48.109,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0953,curl.exe -s ...,python3.exe,443,10.13.238.140,c2|beacon,critical,C2,synthetic-week2
+ALT-0954,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,9418,10.22.95.29,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0955,wscript.exe ...,powershell.exe,8080,10.23.188.135,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0956,sc.exe config ...,rundll32.exe,445,10.7.121.162,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0957,ssh.exe ...,psexec.exe,22,10.17.200.3,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0958,scp.exe -P 2222 ...,scp.exe,2222,10.13.91.246,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0959,svchost.exe -k ...,python3.exe,4443,10.22.237.153,c2|beacon,critical,C2,synthetic-week2
+ALT-0960,robocopy.exe ...,MpCmdRun.exe,9418,10.18.44.147,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-0961,mshta.exe ...,powershell.exe,443,10.15.22.33,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0962,schtasks.exe /create ...,schtasks.exe,135,10.19.72.71,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0963,psexec.exe ...,psexec.exe,135,10.18.190.39,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0964,scp.exe -P 2222 ...,curl.exe,8443,10.8.201.180,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-0965,curl.exe -s ...,python3.exe,4443,10.10.252.22,c2|beacon,high,C2,synthetic-week2
+ALT-0966,wuauclt.exe /DetectNow,git.exe,9418,10.24.99.61,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0967,wscript.exe ...,cmd.exe,8080,10.18.188.216,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0968,rundll32.exe ...,schtasks.exe,445,10.1.43.119,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0969,mstsc.exe ...,ssh.exe,3389,10.23.243.193,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-0970,rclone.exe copy ...,scp.exe,21,10.15.68.38,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0971,powershell.exe -c ...,svchost.exe,8081,10.12.174.81,c2|beacon,high,C2,synthetic-week2
+ALT-0972,MpCmdRun.exe -SignatureUpdate,robocopy.exe,9418,10.19.236.167,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0973,mshta.exe ...,mshta.exe,443,10.25.26.66,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0974,sc.exe config ...,reg.exe,135,10.16.87.174,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-0975,ssh.exe ...,psexec.exe,445,10.2.4.106,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0976,tar.exe -czf ...,scp.exe,2222,10.7.186.73,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0977,python3.exe -c ...,powershell.exe,4443,10.19.24.15,c2|beacon,high,C2,synthetic-week2
+ALT-0978,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,443,10.19.34.97,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-0979,cmd.exe /c ...,powershell.exe,8080,10.8.76.120,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0980,sc.exe config ...,schtasks.exe,0,10.22.232.171,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0981,ssh.exe ...,wmic.exe,445,10.8.199.16,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0982,scp.exe -P 2222 ...,curl.exe,443,10.8.245.209,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0983,python3.exe -c ...,curl.exe,4443,10.15.251.238,c2|beacon,high,C2,synthetic-week2
+ALT-0984,git.exe pull ...,wuauclt.exe,9418,10.3.37.139,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0985,cmd.exe /c ...,powershell.exe,80,10.22.67.27,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0986,rundll32.exe ...,rundll32.exe,389,10.24.115.5,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0987,wmic.exe ...,psexec.exe,445,10.21.100.69,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-0988,curl.exe -X POST ...,scp.exe,443,10.16.182.241,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0989,curl.exe -s ...,curl.exe,8081,10.23.200.208,c2|beacon,high,C2,synthetic-week2
+ALT-0990,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.22.210.200,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0991,powershell.exe -enc ...,mshta.exe,443,10.21.78.103,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-0992,rundll32.exe ...,schtasks.exe,389,10.2.216.118,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0993,wmic.exe ...,wmic.exe,445,10.12.170.49,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-0994,scp.exe -P 2222 ...,tar.exe,2222,10.15.22.227,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-0995,python3.exe -c ...,python3.exe,4443,10.6.7.185,c2|beacon,high,C2,synthetic-week2
+ALT-0996,git.exe pull ...,git.exe,443,10.25.139.165,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-0997,wscript.exe ...,wscript.exe,4444,10.1.87.15,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-0998,rundll32.exe ...,sc.exe,445,10.6.207.168,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-0999,wmic.exe ...,wmic.exe,445,10.1.189.37,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1000,tar.exe -czf ...,scp.exe,443,10.7.180.167,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1001,powershell.exe -c ...,python3.exe,4443,10.9.211.204,c2|beacon,high,C2,synthetic-week2
+ALT-1002,git.exe pull ...,wuauclt.exe,443,10.3.30.128,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1003,cmd.exe /c ...,powershell.exe,8080,10.13.87.208,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1004,schtasks.exe /create ...,rundll32.exe,135,10.10.215.247,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1005,psexec.exe ...,wmic.exe,22,10.2.31.71,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1006,scp.exe -P 2222 ...,rclone.exe,2222,10.17.43.113,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1007,powershell.exe -c ...,python3.exe,4443,10.25.217.162,c2|beacon,critical,C2,synthetic-week2
+ALT-1008,wuauclt.exe /DetectNow,MpCmdRun.exe,9418,10.2.2.2,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1009,powershell.exe -enc ...,mshta.exe,80,10.22.207.203,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1010,reg.exe add ...,reg.exe,135,10.20.70.134,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1011,mstsc.exe ...,wmic.exe,135,10.19.178.10,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1012,rclone.exe copy ...,scp.exe,443,10.20.212.201,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1013,svchost.exe -k ...,curl.exe,4443,10.17.61.50,c2|beacon,high,C2,synthetic-week2
+ALT-1014,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.14.198.161,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1015,cmd.exe /c ...,mshta.exe,4444,10.6.29.204,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1016,sc.exe config ...,sc.exe,135,10.5.172.237,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1017,psexec.exe ...,ssh.exe,22,10.6.112.65,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1018,scp.exe -P 2222 ...,tar.exe,443,10.23.14.237,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1019,python3.exe -c ...,powershell.exe,8081,10.16.30.19,c2|beacon,high,C2,synthetic-week2
+ALT-1020,git.exe pull ...,robocopy.exe,9418,10.6.192.174,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1021,cmd.exe /c ...,powershell.exe,443,10.7.26.61,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1022,reg.exe add ...,sc.exe,135,10.2.121.150,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1023,psexec.exe ...,mstsc.exe,135,10.6.238.157,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1024,rclone.exe copy ...,scp.exe,2222,10.4.118.185,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1025,svchost.exe -k ...,svchost.exe,9001,10.10.33.9,c2|beacon,high,C2,synthetic-week2
+ALT-1026,robocopy.exe ...,wuauclt.exe,443,10.14.118.108,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1027,mshta.exe ...,cmd.exe,443,10.19.41.203,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1028,reg.exe add ...,rundll32.exe,0,10.16.126.221,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1029,mstsc.exe ...,mstsc.exe,22,10.0.187.110,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1030,rclone.exe copy ...,rclone.exe,2222,10.13.149.57,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1031,powershell.exe -c ...,curl.exe,4443,10.1.254.121,c2|beacon,high,C2,synthetic-week2
+ALT-1032,git.exe pull ...,git.exe,9418,10.25.205.179,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1033,wscript.exe ...,wscript.exe,8080,10.2.143.193,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1034,sc.exe config ...,reg.exe,135,10.11.76.62,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1035,psexec.exe ...,mstsc.exe,22,10.5.181.118,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1036,tar.exe -czf ...,scp.exe,21,10.24.36.224,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1037,python3.exe -c ...,svchost.exe,8081,10.22.163.1,c2|beacon,high,C2,synthetic-week2
+ALT-1038,git.exe pull ...,robocopy.exe,443,10.9.110.193,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1039,cmd.exe /c ...,powershell.exe,443,10.23.239.15,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1040,rundll32.exe ...,rundll32.exe,0,10.11.120.159,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1041,ssh.exe ...,ssh.exe,135,10.20.144.181,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1042,rclone.exe copy ...,rclone.exe,2222,10.7.139.30,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1043,python3.exe -c ...,python3.exe,443,10.11.230.69,c2|beacon,critical,C2,synthetic-week2
+ALT-1044,robocopy.exe ...,MpCmdRun.exe,443,10.11.89.116,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1045,powershell.exe -enc ...,wscript.exe,443,10.14.159.95,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1046,reg.exe add ...,sc.exe,445,10.2.101.230,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1047,ssh.exe ...,psexec.exe,445,10.5.71.29,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1048,rclone.exe copy ...,scp.exe,8443,10.6.134.244,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1049,svchost.exe -k ...,curl.exe,9001,10.15.89.108,c2|beacon,critical,C2,synthetic-week2
+ALT-1050,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.2.6.224,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1051,mshta.exe ...,wscript.exe,443,10.20.166.202,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1052,sc.exe config ...,sc.exe,0,10.9.146.34,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1053,wmic.exe ...,ssh.exe,135,10.15.96.249,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1054,tar.exe -czf ...,rclone.exe,2222,10.9.117.245,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1055,python3.exe -c ...,svchost.exe,9001,10.5.215.182,c2|beacon,high,C2,synthetic-week2
+ALT-1056,wuauclt.exe /DetectNow,wuauclt.exe,443,10.1.82.148,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1057,wscript.exe ...,mshta.exe,443,10.5.53.144,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1058,schtasks.exe /create ...,schtasks.exe,135,10.11.115.139,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1059,ssh.exe ...,psexec.exe,445,10.12.239.128,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1060,scp.exe -P 2222 ...,curl.exe,8443,10.0.249.190,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1061,svchost.exe -k ...,curl.exe,443,10.24.252.147,c2|beacon,high,C2,synthetic-week2
+ALT-1062,git.exe pull ...,robocopy.exe,443,10.23.123.231,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1063,cmd.exe /c ...,powershell.exe,443,10.0.103.159,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1064,sc.exe config ...,schtasks.exe,445,10.10.15.156,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1065,wmic.exe ...,ssh.exe,135,10.0.22.138,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1066,tar.exe -czf ...,scp.exe,8443,10.15.82.155,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1067,svchost.exe -k ...,curl.exe,9001,10.22.219.110,c2|beacon,critical,C2,synthetic-week2
+ALT-1068,git.exe pull ...,robocopy.exe,443,10.9.89.90,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1069,wscript.exe ...,powershell.exe,8080,10.23.228.114,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1070,sc.exe config ...,schtasks.exe,135,10.25.187.249,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1071,mstsc.exe ...,wmic.exe,445,10.4.54.78,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1072,curl.exe -X POST ...,tar.exe,21,10.2.2.105,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1073,curl.exe -s ...,python3.exe,8081,10.22.146.194,c2|beacon,high,C2,synthetic-week2
+ALT-1074,wuauclt.exe /DetectNow,wuauclt.exe,9418,10.9.142.126,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1075,mshta.exe ...,mshta.exe,80,10.17.190.119,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1076,rundll32.exe ...,rundll32.exe,135,10.8.77.245,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1077,psexec.exe ...,ssh.exe,3389,10.5.126.233,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1078,rclone.exe copy ...,tar.exe,443,10.24.71.127,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1079,svchost.exe -k ...,curl.exe,8081,10.8.161.176,c2|beacon,critical,C2,synthetic-week2
+ALT-1080,MpCmdRun.exe -SignatureUpdate,robocopy.exe,443,10.8.42.149,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1081,cmd.exe /c ...,mshta.exe,80,10.22.35.92,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1082,rundll32.exe ...,schtasks.exe,389,10.13.163.234,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1083,psexec.exe ...,ssh.exe,22,10.16.164.240,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1084,rclone.exe copy ...,rclone.exe,443,10.19.193.43,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1085,svchost.exe -k ...,svchost.exe,443,10.21.179.177,c2|beacon,critical,C2,synthetic-week2
+ALT-1086,MpCmdRun.exe -SignatureUpdate,robocopy.exe,80,10.0.36.133,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1087,mshta.exe ...,wscript.exe,80,10.10.236.234,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1088,rundll32.exe ...,reg.exe,135,10.16.57.213,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1089,psexec.exe ...,mstsc.exe,3389,10.2.30.210,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1090,tar.exe -czf ...,scp.exe,2222,10.9.177.93,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1091,curl.exe -s ...,svchost.exe,9001,10.22.78.8,c2|beacon,high,C2,synthetic-week2
+ALT-1092,wuauclt.exe /DetectNow,wuauclt.exe,80,10.22.59.79,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1093,cmd.exe /c ...,cmd.exe,4444,10.13.177.196,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1094,rundll32.exe ...,rundll32.exe,0,10.24.111.11,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1095,psexec.exe ...,psexec.exe,445,10.15.31.233,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1096,tar.exe -czf ...,tar.exe,2222,10.21.3.194,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1097,powershell.exe -c ...,python3.exe,9001,10.5.172.90,c2|beacon,high,C2,synthetic-week2
+ALT-1098,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,0,10.18.90.91,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1099,cmd.exe /c ...,powershell.exe,4444,10.18.196.4,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1100,reg.exe add ...,schtasks.exe,135,10.24.138.2,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1101,wmic.exe ...,mstsc.exe,22,10.22.151.48,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1102,tar.exe -czf ...,rclone.exe,2222,10.12.109.55,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1103,curl.exe -s ...,powershell.exe,443,10.3.120.29,c2|beacon,high,C2,synthetic-week2
+ALT-1104,git.exe pull ...,robocopy.exe,0,10.17.185.11,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1105,mshta.exe ...,wscript.exe,4444,10.12.73.117,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1106,sc.exe config ...,reg.exe,0,10.9.253.219,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1107,wmic.exe ...,psexec.exe,3389,10.21.95.46,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1108,scp.exe -P 2222 ...,tar.exe,21,10.14.134.169,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1109,powershell.exe -c ...,python3.exe,8081,10.12.178.152,c2|beacon,high,C2,synthetic-week2
+ALT-1110,wuauclt.exe /DetectNow,MpCmdRun.exe,0,10.6.87.52,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1111,wscript.exe ...,powershell.exe,8080,10.13.186.128,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1112,schtasks.exe /create ...,sc.exe,389,10.15.171.155,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1113,mstsc.exe ...,ssh.exe,135,10.24.117.28,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1114,curl.exe -X POST ...,scp.exe,21,10.7.161.242,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1115,powershell.exe -c ...,powershell.exe,4443,10.2.128.174,c2|beacon,high,C2,synthetic-week2
+ALT-1116,wuauclt.exe /DetectNow,git.exe,0,10.4.78.160,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1117,powershell.exe -enc ...,powershell.exe,80,10.25.120.52,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1118,sc.exe config ...,sc.exe,389,10.17.88.208,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1119,psexec.exe ...,mstsc.exe,445,10.12.116.81,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1120,scp.exe -P 2222 ...,scp.exe,443,10.1.46.143,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1121,python3.exe -c ...,curl.exe,8081,10.4.80.184,c2|beacon,critical,C2,synthetic-week2
+ALT-1122,git.exe pull ...,MpCmdRun.exe,9418,10.21.142.176,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1123,wscript.exe ...,wscript.exe,8080,10.16.15.101,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1124,sc.exe config ...,sc.exe,389,10.24.251.73,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1125,psexec.exe ...,psexec.exe,445,10.4.215.94,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1126,tar.exe -czf ...,curl.exe,21,10.3.110.89,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1127,curl.exe -s ...,svchost.exe,4443,10.21.63.64,c2|beacon,high,C2,synthetic-week2
+ALT-1128,robocopy.exe ...,MpCmdRun.exe,443,10.9.30.87,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1129,powershell.exe -enc ...,mshta.exe,4444,10.14.169.222,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1130,sc.exe config ...,schtasks.exe,445,10.22.121.151,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1131,ssh.exe ...,mstsc.exe,3389,10.10.147.26,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1132,tar.exe -czf ...,rclone.exe,2222,10.15.129.208,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1133,python3.exe -c ...,svchost.exe,443,10.13.52.128,c2|beacon,high,C2,synthetic-week2
+ALT-1134,wuauclt.exe /DetectNow,robocopy.exe,0,10.1.77.147,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1135,cmd.exe /c ...,powershell.exe,4444,10.18.87.70,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1136,sc.exe config ...,sc.exe,135,10.11.204.20,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1137,ssh.exe ...,mstsc.exe,22,10.6.107.103,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1138,scp.exe -P 2222 ...,rclone.exe,443,10.20.181.133,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1139,curl.exe -s ...,python3.exe,8081,10.8.240.164,c2|beacon,critical,C2,synthetic-week2
+ALT-1140,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,0,10.14.38.62,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1141,mshta.exe ...,wscript.exe,80,10.10.221.213,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1142,reg.exe add ...,sc.exe,389,10.9.166.42,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1143,wmic.exe ...,mstsc.exe,135,10.3.39.50,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1144,rclone.exe copy ...,curl.exe,21,10.15.144.254,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1145,curl.exe -s ...,powershell.exe,9001,10.5.70.35,c2|beacon,high,C2,synthetic-week2
+ALT-1146,robocopy.exe ...,robocopy.exe,80,10.20.219.11,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1147,wscript.exe ...,powershell.exe,4444,10.2.81.155,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1148,rundll32.exe ...,sc.exe,389,10.21.169.227,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1149,mstsc.exe ...,wmic.exe,135,10.3.147.189,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1150,tar.exe -czf ...,curl.exe,21,10.2.61.154,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1151,svchost.exe -k ...,svchost.exe,8081,10.25.192.191,c2|beacon,high,C2,synthetic-week2
+ALT-1152,git.exe pull ...,wuauclt.exe,80,10.3.45.55,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1153,wscript.exe ...,wscript.exe,443,10.18.15.126,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1154,rundll32.exe ...,schtasks.exe,0,10.15.175.64,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1155,wmic.exe ...,ssh.exe,3389,10.22.95.211,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1156,tar.exe -czf ...,tar.exe,443,10.22.235.202,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1157,svchost.exe -k ...,curl.exe,443,10.20.246.180,c2|beacon,critical,C2,synthetic-week2
+ALT-1158,MpCmdRun.exe -SignatureUpdate,wuauclt.exe,9418,10.12.3.233,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
+ALT-1159,mshta.exe ...,mshta.exe,4444,10.24.61.77,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1160,reg.exe add ...,sc.exe,389,10.25.197.165,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1161,psexec.exe ...,ssh.exe,445,10.24.241.126,lateral-movement|remote-exec,high,Lateral Movement,synthetic-week2
+ALT-1162,scp.exe -P 2222 ...,curl.exe,21,10.3.212.42,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1163,powershell.exe -c ...,svchost.exe,8081,10.19.187.209,c2|beacon,critical,C2,synthetic-week2
+ALT-1164,git.exe pull ...,MpCmdRun.exe,443,10.20.165.48,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1165,wscript.exe ...,cmd.exe,4444,10.12.52.161,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1166,schtasks.exe /create ...,rundll32.exe,445,10.5.64.133,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1167,mstsc.exe ...,ssh.exe,3389,10.15.224.189,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1168,curl.exe -X POST ...,rclone.exe,2222,10.25.73.51,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1169,curl.exe -s ...,svchost.exe,9001,10.12.225.97,c2|beacon,high,C2,synthetic-week2
+ALT-1170,MpCmdRun.exe -SignatureUpdate,MpCmdRun.exe,80,10.2.250.119,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1171,mshta.exe ...,cmd.exe,4444,10.12.159.110,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1172,reg.exe add ...,rundll32.exe,389,10.5.243.146,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1173,psexec.exe ...,mstsc.exe,3389,10.21.127.31,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1174,rclone.exe copy ...,rclone.exe,2222,10.9.192.127,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1175,python3.exe -c ...,curl.exe,9001,10.19.56.211,c2|beacon,critical,C2,synthetic-week2
+ALT-1176,wuauclt.exe /DetectNow,git.exe,80,10.13.203.38,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1177,mshta.exe ...,mshta.exe,8080,10.19.116.233,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1178,schtasks.exe /create ...,sc.exe,445,10.0.121.35,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1179,mstsc.exe ...,wmic.exe,3389,10.22.109.189,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1180,curl.exe -X POST ...,tar.exe,443,10.17.16.14,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1181,python3.exe -c ...,curl.exe,443,10.19.241.172,c2|beacon,high,C2,synthetic-week2
+ALT-1182,MpCmdRun.exe -SignatureUpdate,robocopy.exe,9418,10.9.251.102,benign-anomaly|routine-admin,medium,Benign Anomaly,synthetic-week2
+ALT-1183,mshta.exe ...,cmd.exe,4444,10.18.46.67,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1184,sc.exe config ...,schtasks.exe,0,10.4.23.82,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1185,wmic.exe ...,ssh.exe,445,10.10.12.251,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1186,scp.exe -P 2222 ...,curl.exe,2222,10.13.73.232,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1187,svchost.exe -k ...,svchost.exe,8081,10.5.81.189,c2|beacon,critical,C2,synthetic-week2
+ALT-1188,wuauclt.exe /DetectNow,git.exe,443,10.6.39.14,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1189,cmd.exe /c ...,powershell.exe,80,10.8.42.181,execution|dropper,critical,Malware Execution,synthetic-week2
+ALT-1190,sc.exe config ...,rundll32.exe,0,10.1.114.92,priv-esc|persistence,critical,Privilege Escalation,synthetic-week2
+ALT-1191,mstsc.exe ...,mstsc.exe,445,10.23.222.38,lateral-movement|remote-exec,medium,Lateral Movement,synthetic-week2
+ALT-1192,curl.exe -X POST ...,tar.exe,8443,10.9.47.214,exfiltration|archive,high,Data Exfiltration,synthetic-week2
+ALT-1193,svchost.exe -k ...,python3.exe,4443,10.16.197.147,c2|beacon,high,C2,synthetic-week2
+ALT-1194,git.exe pull ...,MpCmdRun.exe,80,10.24.128.174,benign-anomaly|routine-admin,low,Benign Anomaly,synthetic-week2
+ALT-1195,mshta.exe ...,powershell.exe,443,10.21.252.175,execution|dropper,high,Malware Execution,synthetic-week2
+ALT-1196,sc.exe config ...,schtasks.exe,445,10.10.40.8,priv-esc|persistence,high,Privilege Escalation,synthetic-week2
+ALT-1197,mstsc.exe ...,mstsc.exe,3389,10.20.245.69,lateral-movement|remote-exec,critical,Lateral Movement,synthetic-week2
+ALT-1198,tar.exe -czf ...,curl.exe,443,10.20.160.244,exfiltration|archive,critical,Data Exfiltration,synthetic-week2
+ALT-1199,svchost.exe -k ...,python3.exe,9001,10.1.206.165,c2|beacon,critical,C2,synthetic-week2
+ALT-1200,robocopy.exe ...,MpCmdRun.exe,443,10.17.244.155,benign-anomaly|routine-admin,info,Benign Anomaly,synthetic-week2
