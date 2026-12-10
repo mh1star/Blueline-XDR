@@ -1,5 +1,5 @@
 ﻿"""
-Baseline alert classifier (E7 - Week 3).
+Baseline alert classifier (E7 - Week 3/4).
 Heuristic/rule-assisted classifier covering the 6 target categories and MITRE ATT&CK hints.
 Synthetic dataset evaluation is for structural verification only; real labeled lab data is required for benchmark accuracy.
 """
@@ -20,8 +20,8 @@ MALWARE_TOKENS = [
 ]
 PRIV_ESC_TOKENS = [
     "runas", "sudo", "uac", "token", "seimpersonate", "sedebugprivilege",
-    "privilege", "schtasks", "sc.exe", "reg add", "getsystem", "elevat",
-    "whoami /priv", "bypassuac", "setuid"
+    "privilege", "priv-esc", "persistence", "schtasks", "sc.exe",
+    "reg.exe", "reg add", "getsystem", "elevat", "whoami /priv", "bypassuac", "setuid"
 ]
 LATERAL_TOKENS = [
     "psexec", "wmic", "winrm", "rdp", "mstsc", "smb", "admin$", "c$",
@@ -72,7 +72,11 @@ class AlertClassifierAI:
             "Benign Anomaly": self._count_matches(combined, BENIGN_TOKENS),
         }
 
-        # إشارة مساندة لـ Malware Execution فقط عند وجود powershell/cmd/rundll32 مع سياق تنفيذ مشبوه
+        if any(tag in combined for tag in ["priv-esc", "persistence"]) and any(
+            proc in combined for proc in ["reg.exe", "rundll32.exe"]
+        ):
+            scores["Privilege Escalation"] += 2
+
         if any(p in combined for p in ["powershell", "cmd.exe", "rundll32"]) and any(
             k in combined for k in ["-enc", "downloadstring", "frombase64", "temp\\", "appdata"]
         ):
@@ -92,7 +96,7 @@ class AlertClassifierAI:
 
         mitre_map = {
             "Malware Execution": "T1059.001" if "powershell" in combined else "T1204",
-            "Privilege Escalation": "T1548",
+            "Privilege Escalation": "T1547" if "persistence" in combined else "T1548",
             "Lateral Movement": "T1021",
             "Data Exfiltration": "T1567" if ("rclone" in combined or "443" in combined) else "T1041",
             "C2": "T1071",
