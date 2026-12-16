@@ -78,11 +78,20 @@ class AlertClassifierAI:
             scores["Privilege Escalation"] += 2
 
         if any(p in combined for p in ["powershell", "cmd.exe", "rundll32"]) and any(
-            k in combined for k in ["-enc", "downloadstring", "frombase64", "temp\\", "appdata"]
+            k in combined for k in ["-enc", "downloadstring", "frombase64", "temp\\", "appdata", "dropper", "execution"]
         ):
             scores["Malware Execution"] += 1
 
-        best_category = max(scores, key=lambda k: scores[k])
+        # Tie-breaker: prefer Malware Execution when execution/dropper context is present and tied with C2
+        if (
+            scores["Malware Execution"] > 0
+            and scores["Malware Execution"] == scores["C2"]
+            and any(t in combined for t in ["dropper", "execution"])
+        ):
+            best_category = "Malware Execution"
+        else:
+            best_category = max(scores, key=lambda k: scores[k])
+
         best_score = scores[best_category]
 
         if best_score == 0:
